@@ -72,5 +72,11 @@ Matching as recommended by ARRL: call (also with /P), band and time ±30 min; th
 
 Data: `~/Library/Application Support/FT710Control/logbook.json` (backed up at every start).
 
+**Adding a QSO manually** (log window → **Add QSO…**)
+
+- E.g. QSOs from a second radio on **2 m, 70 cm, 23 cm** (or HF): call with QRZ/HamQTH, **UTC date and time**, **band** (160 m … 3 cm) with a suggested typical frequency for the mode (editable; the frequency must lie in the band), **mode** (also MSK144 and Q65), RST, name, QTH, **locator** (with it the QSO counts for VUCC), comment.
+- **Propagation** (ADIF PROP_MODE): repeater, satellite (with its name, e.g. QO-100 – required by LoTW), tropo, sporadic E, meteor scatter, EME, aurora, F2. **My radio** and **power** (MY_RIG, TX_PWR) – remembered, so for the second radio you enter them once.
+- **Save and next** – saves and clears the call, while date, band, mode and radio stay (handy for logging a series of QSOs). Saved as in the program's log: entity, zones, distance, upload to services.
+
 ---
 ← [Display – colours and 3D mode](Display-colours-and-3D-mode) · [Home](Home) · [Online services (LoTW, QRZ, eQSL, WRL…)](Online-services-LoTW-QRZ-eQSL-WRL) →
