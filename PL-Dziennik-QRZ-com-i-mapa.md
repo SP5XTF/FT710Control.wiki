@@ -72,6 +72,8 @@ Dopasowanie jak zaleca ARRL: znak (także z /P), pasmo i czas ±30 min; tryb roz
 
 Dane: `~/Library/Application Support/FT710Control/logbook.json` (kopia przy każdym uruchomieniu).
 
+- **Dane z QRZ przy wpisywaniu znaku** (formularz dziennika, „Dodaj QSO…”, SSTV/CW/RTTY, panel zdalny): imię, QTH i lokator wpisują się same. Po zmianie znaku (niepełny „SP5X”, poprawka ostatniej litery) dane poprzedniego znaku znikają, a wchodzą dane nowego – pola poprawione ręcznie zostają bez zmian.
+
 **Ręczne dodanie QSO** (okno dziennika → **Dodaj QSO…**)
 
 - Np. łączności z drugiego radia na **2 m, 70 cm, 23 cm** (albo HF): znak z QRZ/HamQTH, **data i godzina UTC**, **pasmo** (160 m … 3 cm) z podpowiedzią typowej częstotliwości dla emisji (do zmiany; częstotliwość musi leżeć w paśmie), **emisja** (także MSK144 i Q65), RST, imię, QTH, **lokator** (z nim łączność liczy się do VUCC), uwagi.

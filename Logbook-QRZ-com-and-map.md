@@ -72,6 +72,8 @@ Matching as recommended by ARRL: call (also with /P), band and time ±30 min; th
 
 Data: `~/Library/Application Support/FT710Control/logbook.json` (backed up at every start).
 
+- **QRZ data while typing a call** (log form, “Add QSO…”, SSTV/CW/RTTY, remote panel): name, QTH and locator fill in themselves. After the call changes (an incomplete “SP5X”, correcting the last letter) the previous call's data is removed and the new call's data comes in – fields you corrected by hand stay unchanged.
+
 **Adding a QSO manually** (log window → **Add QSO…**)
 
 - E.g. QSOs from a second radio on **2 m, 70 cm, 23 cm** (or HF): call with QRZ/HamQTH, **UTC date and time**, **band** (160 m … 3 cm) with a suggested typical frequency for the mode (editable; the frequency must lie in the band), **mode** (also MSK144 and Q65), RST, name, QTH, **locator** (with it the QSO counts for VUCC), comment.
