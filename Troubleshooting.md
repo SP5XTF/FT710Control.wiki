@@ -8,7 +8,7 @@
 
 **macOS asks for the Keychain password (QRZ)** – click “Always Allow”. After every new build macOS asks again (it treats it as a new program).
 
-**Greyed-out control** – the radio did not answer its command; details in CAT LOG.
+**Greyed-out control** – the radio did not answer its command; details in the Help → CAT log window.
 
 **No audio from the radio** – microphone permission for the program (System Settings → Privacy & Security → Microphone), the correct “From radio (RX)” device.
 
@@ -21,6 +21,10 @@
 **The CW decoder prints garbage** – check the SNR (bar in the CW tab) and pick the station by clicking the spectrum; with several stations close together, narrow the radio filter (RX BW).
 
 **Restoring the logbook** – in the logbook window click **Restore from backup…** and choose a backup. Manually: backups are in `~/Library/Application Support/FT710Control/` (`logbook-kopia.json`, `logbook-przed-….json`) – quit the program, rename the chosen backup to `logbook.json` and start the program again. If the Mac's disk failed: daily backups are in iCloud Drive (folder **FT-710 Control/Kopie dziennika**) – on a new computer restore them with **Restore from backup…**, and `dziennik-najnowszy.adi` can be imported into any program.
+
+**Diagnostic report** (menu **Help → Save diagnostic report…**)
+
+- One text file to attach to a bug report on GitHub (Issues): program version, macOS, Mac model, the radio connection state, the latest CAT and scope log entries, audio devices, the FT8, remote operation and CAT Share state, and the settings – **without passwords**. Save it right after the problem occurs, before quitting the program.
 
 ---
 ← [Shortcuts](Shortcuts) · [Home](Home) · [About](About) →

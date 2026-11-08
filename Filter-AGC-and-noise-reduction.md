@@ -17,7 +17,7 @@
 - **DNR, NB, PROC** – as on the radio: the **button** turns it on and off, the **slider** next to it (the knob equivalent) changes the level remembered in the radio – also while the function is off (slider dimmed); turning it back on returns to that level.
 - **MIC, AMC** – microphone gain and automatic power control.
 
-Settings are read from the radio after connecting and about every 3 s, so changes made with the radio's knobs show up too. A greyed-out control = the radio did not answer its command (listed in the CAT LOG tab).
+Settings are read from the radio after connecting and about every 3 s, so changes made with the radio's knobs show up too. A greyed-out control = the radio did not answer its command (listed in the **Help → CAT log** window, ⌥⌘L).
 
 - **NAR** – the radio's narrow filter (button in the “RX DSP / Filter” box, next to NOTCH, DNF and CONTOUR; also in the remote panel, Filter section). RX BW then switches to the radio's narrow range. **DNR** – the radio's digital noise reduction (right column: on/off and level 1–15; in the remote panel – Receive section).
 

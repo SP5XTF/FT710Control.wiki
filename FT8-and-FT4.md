@@ -87,4 +87,4 @@ How it is determined:
 - Do not call ordinary stations in Hound mode – untick Hound after working the DXpedition.
 
 ---
-← [RTTY – decoder and sending](RTTY-decoder-and-sending) · [Home](Home) · [POTA – Parks on the Air](POTA-Parks-on-the-Air) →
+← [RTTY – decoder and sending](RTTY-decoder-and-sending) · [Home](Home) · [PSK31 and PSK63](PSK31-and-PSK63) →

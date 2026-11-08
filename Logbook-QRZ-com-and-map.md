@@ -68,13 +68,13 @@ Matching as recommended by ARRL: call (also with /P), band and time ±30 min; th
 - **Statistics…** – a summary (QSOs, unique stations, DXCC entities, days with QSOs, best day) and charts: QSOs by year, bands, modes, continents, UTC hours; period selection.
 - **Award references** in the QSO edit window: gmina (CNTY), IOTA, SOTA, WWFF, POTA – standard ADIF fields.
 - **ADIF import and export** (ADIF 3.1.4, with COUNTRY, DXCC, CQZ, ITUZ, DISTANCE).
-- **Receive QSOs from WSJT-X / JTDX** – in WSJT-X: Settings → Reporting → UDP Server `127.0.0.1`, port `2237`.
+- **Receive QSOs from WSJT-X / JTDX** – in WSJT-X: Settings → Reporting → UDP Server `127.0.0.1`, port `2237`. Right after it is added the QSO is completed with QRZ/HamQTH data (name, QTH… – empty fields only; the locator from WSJT-X stays).
 
 Data: `~/Library/Application Support/FT710Control/logbook.json` (backed up at every start).
 
 - **QRZ data while typing a call** (log form, “Add QSO…”, SSTV/CW/RTTY, remote panel): name, QTH and locator fill in themselves. After the call changes (an incomplete “SP5X”, correcting the last letter) the previous call's data is removed and the new call's data comes in – fields you corrected by hand stay unchanged.
 
-**Adding a QSO manually** (log window → **Add QSO…**)
+**Adding a QSO manually** (the log form on the main tab → **Add manually…**, with what is already entered in the form; or the log window → **Add QSO…**)
 
 - E.g. QSOs from a second radio on **2 m, 70 cm, 23 cm** (or HF): call with QRZ/HamQTH, **UTC date and time**, **band** (160 m … 3 cm) with a suggested typical frequency for the mode (editable; the frequency must lie in the band), **mode** (also MSK144 and Q65), RST, name, QTH, **locator** (with it the QSO counts for VUCC), comment.
 - **Propagation** (ADIF PROP_MODE): repeater, satellite (with its name, e.g. QO-100 – required by LoTW), tropo, sporadic E, meteor scatter, EME, aurora, F2. **My radio** and **power** (MY_RIG, TX_PWR) – remembered, so for the second radio you enter them once.

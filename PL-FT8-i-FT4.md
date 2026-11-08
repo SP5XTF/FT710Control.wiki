@@ -87,4 +87,4 @@ Jak to jest liczone:
 - Zwykłych stacji nie wołaj w trybie Hound – po pracy z DXpedycją odznacz Hound.
 
 ---
-← [RTTY – dekoder i nadawanie](PL-RTTY-dekoder-i-nadawanie) · [Strona główna](Home) · [POTA – Parki w eterze](PL-POTA-Parki-w-eterze) →
+← [RTTY – dekoder i nadawanie](PL-RTTY-dekoder-i-nadawanie) · [Strona główna](Home) · [PSK31 i PSK63](PL-PSK31-i-PSK63) →

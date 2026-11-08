@@ -22,7 +22,7 @@ Control the radio from a browser (iPhone, iPad, any computer).
 
 ### Via Tailscale (with transmit)
 
-1. **REMOTE** tab: set a password (min. 8 characters) and turn the server on. The switch states (server, remote transmit, home network) are remembered – after restarting the program the server turns on by itself; if you leave “Allow remote transmit” on, an operator with the password can transmit right after the program starts.
+1. **REMOTE** tab: set a password (min. 8 characters; stored in the macOS Keychain, like the program's other passwords) and turn the server on. The switch states (server, remote transmit, home network) are remembered – after restarting the program the server turns on by itself; if you leave “Allow remote transmit” on, an operator with the password can transmit right after the program starts.
 2. Once in Terminal: `tailscale serve --bg 8710`. If Terminal answers “command not found: tailscale”, the Tailscale app did not add the command to the path – use the full path: `/Applications/Tailscale.app/Contents/MacOS/Tailscale serve --bg 8710`, or (Standalone version) install the command in the Tailscale app settings (command-line integration), or add an alias to `~/.zshrc`: `alias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"`.
 3. On a phone with Tailscale open `https://<mac-name>.<tailnet>.ts.net`, enter the password, tap “Włącz audio” (the browser page is currently in Polish only).
 4. Transmit requires **Allow remote transmit** at the station.

@@ -22,7 +22,7 @@ Sterowanie radiem z przeglądarki (iPhone, iPad, dowolny komputer).
 
 ### Przez Tailscale (z nadawaniem)
 
-1. Zakładka **ZDALNIE**: ustaw hasło (min. 8 znaków) i włącz serwer. Stan przełączników (serwer, nadawanie zdalne, sieć domowa) jest zapamiętywany – po ponownym uruchomieniu serwer włącza się sam; jeśli zostawisz „Pozwól na nadawanie zdalne”, operator z hasłem może nadawać od razu po starcie programu.
+1. Zakładka **ZDALNIE**: ustaw hasło (min. 8 znaków; przechowywane w pęku kluczy macOS, jak pozostałe hasła programu) i włącz serwer. Stan przełączników (serwer, nadawanie zdalne, sieć domowa) jest zapamiętywany – po ponownym uruchomieniu serwer włącza się sam; jeśli zostawisz „Pozwól na nadawanie zdalne”, operator z hasłem może nadawać od razu po starcie programu.
 2. Jednorazowo w Terminalu: `tailscale serve --bg 8710`. Jeśli Terminal odpowiada „command not found: tailscale”, aplikacja Tailscale nie dodała polecenia do ścieżki – użyj pełnej ścieżki: `/Applications/Tailscale.app/Contents/MacOS/Tailscale serve --bg 8710`, albo (wersja Standalone) zainstaluj polecenie w ustawieniach aplikacji Tailscale (integracja z wierszem poleceń), albo dodaj do `~/.zshrc` alias: `alias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"`.
 3. Na telefonie z Tailscale otwórz `https://<nazwa-maca>.<tailnet>.ts.net`, podaj hasło, dotknij „Włącz audio”.
 4. Nadawanie wymaga na stacji zaznaczenia **Pozwól na nadawanie zdalne**.

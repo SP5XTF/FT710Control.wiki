@@ -17,7 +17,7 @@
 - **DNR, NB, PROC** – jak w radiu: **przycisk** włącza i wyłącza, **suwak** obok (odpowiednik pokrętła) zmienia poziom zapamiętany w radiu – także przy wyłączonej funkcji (suwak przygaszony); ponowne włączenie wraca do tego poziomu.
 - **MIC, AMC** – poziom mikrofonu i automatycznej kontroli mocy.
 
-Ustawienia są odczytywane z radia po połączeniu i co ok. 3 s, więc zmiany gałkami na radiu też są widoczne. Kontrolka wyszarzona = radio nie odpowiedziało na jej komendę (lista w zakładce LOG CAT).
+Ustawienia są odczytywane z radia po połączeniu i co ok. 3 s, więc zmiany gałkami na radiu też są widoczne. Kontrolka wyszarzona = radio nie odpowiedziało na jej komendę (lista w oknie **Pomoc → Dziennik CAT**, ⌥⌘L).
 
 - **NAR** – wąski filtr radia (przycisk w ramce „RX DSP / Filtr”, obok NOTCH, DNF i CONTOUR; także w panelu zdalnym, sekcja Filtr). Szerokość RX BW zmienia się wtedy na zakres wąski radia. **DNR** – cyfrowa redukcja szumu radia (prawa kolumna: włączenie i poziom 1–15; w panelu zdalnym – sekcja Odbiór).
 

@@ -23,5 +23,12 @@ Polski / English is selected in the status bar. The change is immediate and does
 - Logbook – full QSO list, ADIF import/export, station and QRZ settings.
 - Help – this window (⌘?).
 
+### Window layout – smaller screens
+
+- Change the **height of the bottom panel** (tabs) by dragging the handle above the tab bar – the height is remembered. **Double-click the handle** or **⌥⌘B** (View menu) collapses the panel to the tab bar alone; clicking a tab expands it again.
+- Collapse the **left column boxes** (Band, Mode, RX DSP / Filter, AGC, NR Mac) by clicking their title – rarely used ones take no space; the state is remembered.
+- When a column does not fit, a scroll bar is shown. In a low window the bottom panel gives room to the top by itself (VFO, meters, scope).
+- **Narrow window** (from 1280 pt – fits a MacBook Air without an external monitor): VFO-B is shown as one row under VFO-A (frequency, mode, TX with SPLIT), and tabs that do not fit are in the **MORE ▾** menu at the end of the bar (the selected one shows its name there).
+
 ---
 [Home](Home) · [Station profile](Station-profile) →

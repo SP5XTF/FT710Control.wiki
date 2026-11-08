@@ -1,1 +1,1 @@
-*Generated from the built-in help of FT-710 Control 0.9.3-beta – do not edit here; changes go into the program (Help.swift) and `tools/make_wiki.py`. · Wygenerowane z pomocy programu – nie edytuj tutaj.*
+*Generated from the built-in help of FT-710 Control 0.9.4-beta – do not edit here; changes go into the program (Help.swift) and `tools/make_wiki.py`. · Wygenerowane z pomocy programu – nie edytuj tutaj.*

@@ -4,7 +4,7 @@
 (including Fox/Hound), logbook with QSL confirmations and awards, DX Cluster, POTA, contests, CW/RTTY/SSTV and
 remote operation from an iPhone or iPad browser.
 
-> **Public beta 0.9.3-beta.** Download: [Releases](https://github.com/sp5xtf/FT710Control/releases) · Bug reports: [Issues](https://github.com/sp5xtf/FT710Control/issues) ·
+> **Public beta 0.9.4-beta.** Download: [Releases](https://github.com/sp5xtf/FT710Control/releases) · Bug reports: [Issues](https://github.com/sp5xtf/FT710Control/issues) ·
 > Requirements: macOS 13 or later, Apple Silicon, Yaesu FT-710 over USB.
 
 This documentation is the program's built-in help (menu **Help → FT-710 Control Help**, ⌘?), in English and Polish.
@@ -26,6 +26,8 @@ This documentation is the program's built-in help (menu **Help → FT-710 Contro
 - [Propagation](Propagation)
 - [RTTY – decoder and sending](RTTY-decoder-and-sending)
 - [FT8 and FT4](FT8-and-FT4)
+- [PSK31 and PSK63](PSK31-and-PSK63)
+- [Tools: SWR sweep and who hears me](Tools-SWR-sweep-and-who-hears-me)
 - [POTA – Parks on the Air](POTA-Parks-on-the-Air)
 - [Alerts](Alerts)
 - [Contests – scoring and Cabrillo](Contests-scoring-and-Cabrillo)
@@ -57,6 +59,8 @@ This documentation is the program's built-in help (menu **Help → FT-710 Contro
 - [Propagacja](PL-Propagacja)
 - [RTTY – dekoder i nadawanie](PL-RTTY-dekoder-i-nadawanie)
 - [FT8 i FT4](PL-FT8-i-FT4)
+- [PSK31 i PSK63](PL-PSK31-i-PSK63)
+- [Narzędzia: pomiar SWR i kto mnie słyszy](PL-Narzedzia-pomiar-SWR-i-kto-mnie-slyszy)
 - [POTA – Parki w eterze](PL-POTA-Parki-w-eterze)
 - [Alerty](PL-Alerty)
 - [Zawody – punktacja i Cabrillo](PL-Zawody-punktacja-i-Cabrillo)

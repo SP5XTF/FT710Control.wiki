@@ -27,4 +27,4 @@ Zakładka **POTA**: spoty aktywatorów z parków (Parks on the Air), statystyki 
 API POTA jest nieoficjalne i może się zmienić bez zapowiedzi – jeśli spoty przestaną się pojawiać, komunikat błędu jest w prawym górnym rogu zakładki.
 
 ---
-← [FT8 i FT4](PL-FT8-i-FT4) · [Strona główna](Home) · [Alerty](PL-Alerty) →
+← [Narzędzia: pomiar SWR i kto mnie słyszy](PL-Narzedzia-pomiar-SWR-i-kto-mnie-slyszy) · [Strona główna](Home) · [Alerty](PL-Alerty) →

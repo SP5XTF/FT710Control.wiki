@@ -27,4 +27,4 @@ The **POTA** tab: activator spots from parks (Parks on the Air), user statistics
 The POTA API is unofficial and may change without notice – if spots stop appearing, the error message is in the top right corner of the tab.
 
 ---
-← [FT8 and FT4](FT8-and-FT4) · [Home](Home) · [Alerts](Alerts) →
+← [Tools: SWR sweep and who hears me](Tools-SWR-sweep-and-who-hears-me) · [Home](Home) · [Alerts](Alerts) →
