@@ -4,7 +4,7 @@
 (including Fox/Hound), logbook with QSL confirmations and awards, DX Cluster, POTA, contests, CW/RTTY/SSTV and
 remote operation from an iPhone or iPad browser.
 
-> **Public beta 0.9.4-beta.** Download: [Releases](https://github.com/sp5xtf/FT710Control/releases) · Bug reports: [Issues](https://github.com/sp5xtf/FT710Control/issues) ·
+> **Public beta 0.9.5-beta.** Download: [Releases](https://github.com/sp5xtf/FT710Control/releases) · Bug reports: [Issues](https://github.com/sp5xtf/FT710Control/issues) ·
 > Requirements: macOS 13 or later, Apple Silicon, Yaesu FT-710 over USB.
 
 This documentation is the program's built-in help (menu **Help → FT-710 Control Help**, ⌘?), in English and Polish.
