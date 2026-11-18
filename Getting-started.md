@@ -30,5 +30,10 @@ Polski / English is selected in the status bar. The change is immediate and does
 - When a column does not fit, a scroll bar is shown. In a low window the bottom panel gives room to the top by itself (VFO, meters, scope).
 - **Narrow window** (from 1280 pt – fits a MacBook Air without an external monitor): VFO-B is shown as one row under VFO-A (frequency, mode, TX with SPLIT), and tabs that do not fit are in the **MORE ▾** menu at the end of the bar (the selected one shows its name there).
 
+**Configuration** (program menu → **Configuration…**, ⌘,)
+
+- All settings in one window, with a description of each section: **Station** (profile, QRZ/HamQTH accounts), **Radio and CAT** (port, speed, automatic connection, transmit time limit), **Scope and waterfall**, **Log and services** (LoTW, eQSL, QRZ, Club Log, HRDLog, WRL), **Alerts**, **CAT Share**, **Remote operation** (with the Cloudflare tunnel) and **Program** (language, updates, settings backup, diagnostic report).
+- The former DISPLAY, CAT SHARE and REMOTE tabs are now Configuration sections. Operating settings (e.g. FT8 options, CW keying, DSP filters) also stay in the tabs where they are needed while operating.
+
 ---
 [Home](Home) · [Station profile](Station-profile) →

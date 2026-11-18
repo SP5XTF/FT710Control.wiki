@@ -4,7 +4,7 @@
 
 CAT Share lets other programs control the radio through this app (the only owner of the serial port).
 
-1. **CAT SHARE** tab → turn on the rigctl server `127.0.0.1:4532`. The switch states (server, “Allow PTT”) are remembered – after restarting the program the server turns on by itself.
+1. **Configuration (⌘,) → CAT Share** → turn on the rigctl server `127.0.0.1:4532`. The switch states (server, “Allow PTT”) are remembered – after restarting the program the server turns on by itself.
 2. In WSJT-X: Settings → Radio:
 - Rig: **Hamlib NET rigctl**, Network Server: **127.0.0.1:4532**
 - PTT Method: **CAT**, Mode: **Data/Pkt**, Split Operation: **Fake It** or **Rig**

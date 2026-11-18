@@ -30,5 +30,10 @@ Polski / English wybierasz w pasku stanu. Zmiana działa od razu, bez rozłącza
 - Gdy kolumna się nie mieści, widać pasek przewijania. Przy niskim oknie dolny panel sam oddaje miejsce górze (VFO, wskaźniki, skop).
 - **Wąskie okno** (od 1280 pt – mieści się na MacBooku Air bez zewnętrznego monitora): VFO-B pokazuje się jednym wierszem pod VFO-A (częstotliwość, tryb, TX przy SPLIT), a zakładki, które się nie mieszczą, są w menu **WIĘCEJ ▾** na końcu paska (wybrana pokazuje tam swoją nazwę).
 
+**Konfiguracja** (menu programu → **Konfiguracja…**, ⌘,)
+
+- Wszystkie ustawienia w jednym oknie, z opisem każdego działu: **Stacja** (profil, konta QRZ/HamQTH), **Radio i CAT** (port, prędkość, automatyczne łączenie, limit czasu nadawania), **Skop i wodospad**, **Dziennik i serwisy** (LoTW, eQSL, QRZ, Club Log, HRDLog, WRL), **Alerty**, **CAT Share**, **Praca zdalna** (z tunelem Cloudflare) i **Program** (język, aktualizacje, kopia ustawień, raport diagnostyczny).
+- Dawne zakładki EKRAN, CAT SHARE i ZDALNIE są teraz działami Konfiguracji. Ustawienia pracy (np. opcje FT8, kluczowanie CW, filtry DSP) zostają też w zakładkach, gdzie są potrzebne przy pracy.
+
 ---
 [Strona główna](Home) · [Profil stacji](PL-Profil-stacji) →

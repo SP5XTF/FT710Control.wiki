@@ -8,7 +8,7 @@ Control the radio from a browser (iPhone, iPad, any computer).
 
 - **Layout**: one column on a phone; on an iPad in landscape and on a computer the scope is wide on the right and the controls on the left.
 - **Language PL / EN** – a button in the corner (remembered in the browser); by default the program's language.
-- **Scope** with tap-to-tune and **station calls** from DX Cluster and POTA – the same colours as on the program's scope (watched, new entity, unconfirmed; POTA with a green outline); tapping a call tunes the radio. Display depends on the “Stations on the scope” switches in the DISPLAY tab.
+- **Scope** with tap-to-tune and **station calls** from DX Cluster and POTA – the same colours as on the program's scope (watched, new entity, unconfirmed; POTA with a green outline); tapping a call tunes the radio. Display depends on the “Stations on the scope” switches in **Configuration → Scope and waterfall**.
 - **Bands** remember the last frequency and mode (in this browser); by default phone (LSB below 10 MHz, USB above), 30 m – CW.
 - **Radio**: ATT, IPO, AGC, power (slider), in CW the radio's key speed (KS); collapsible sections **Receive** (AF, RF, SQL, NB and DNR with levels, DNF), **Filter** (NAR, width, IF shift, notch and contour with frequency), **Transmit** (MIC, PROC with level, AMC), **Tuner and memories** (tuner, TUNE, radio memory messages M1–M5). Next to the frequency: VFO B, **A=B**, **A↔B**, **SPLIT**.
 - **Log**: call (QRZ data and “worked: N QSOs” as in the program), RST (empty – the mode default), name, QTH, locator, comment; frequency and mode from the radio; saved by the same function as in the program (upload to services per settings); a list of recent QSOs.
@@ -22,12 +22,12 @@ Control the radio from a browser (iPhone, iPad, any computer).
 
 ### Via Tailscale (with transmit)
 
-1. **REMOTE** tab: set a password (min. 8 characters; stored in the macOS Keychain, like the program's other passwords) and turn the server on. The switch states (server, remote transmit, home network) are remembered – after restarting the program the server turns on by itself; if you leave “Allow remote transmit” on, an operator with the password can transmit right after the program starts.
+1. **Configuration (⌘,) → Remote operation**: set a password (min. 8 characters; stored in the macOS Keychain, like the program's other passwords) and turn the server on. The switch states (server, remote transmit, home network) are remembered – after restarting the program the server turns on by itself; if you leave “Allow remote transmit” on, an operator with the password can transmit right after the program starts.
 2. Once in Terminal: `tailscale serve --bg 8710`. If Terminal answers “command not found: tailscale”, the Tailscale app did not add the command to the path – use the full path: `/Applications/Tailscale.app/Contents/MacOS/Tailscale serve --bg 8710`, or (Standalone version) install the command in the Tailscale app settings (command-line integration), or add an alias to `~/.zshrc`: `alias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"`.
 3. On a phone with Tailscale open `https://<mac-name>.<tailnet>.ts.net`, enter the password, tap “Włącz audio” (the browser page is currently in Polish only).
 4. Transmit requires **Allow remote transmit** at the station.
 
-**Over the internet without Tailscale – Cloudflare tunnel** (REMOTE tab)
+**Over the internet without Tailscale – Cloudflare tunnel** (Configuration → Remote operation)
 
 - The phone only needs a browser (Safari) – no app and no account. On the Mac, once in Terminal: `brew install cloudflared` (a free Cloudflare program).
 - The remote password must have at least **12 characters** (the address is public). **Start the tunnel** – after a moment the `https://….trycloudflare.com` address appears with a **QR code** (scan it with the iPhone camera), **Copy** and **Open**. Option “Start together with remote operation”.

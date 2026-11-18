@@ -2,7 +2,7 @@
 
 *[Wersja polska](PL-Ekran-kolory-i-tryb-3D)*
 
-The **DISPLAY** tab changes how the RF scope looks. Changes appear on the scope immediately and are remembered.
+**Configuration (⌘,) → Scope and waterfall** changes how the RF scope looks. Changes appear on the scope immediately and are remembered.
 
 **Waterfall colours:** Classic, **Turbo (SDR)** (navy noise, signals from green to red – as in modern SDR programs), **Inferno** (purple → orange → white), Fire, Ocean, Green phosphor, Rainbow, Grayscale – click a palette preview. The change recolours the whole waterfall history at once. “Same palette for the audio spectrum” also applies it in the AUDIO SPECTRUM tab.
 

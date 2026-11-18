@@ -2,7 +2,7 @@
 
 *[English version](Display-colours-and-3D-mode)*
 
-Zakładka **EKRAN** zmienia wygląd skopu RF. Zmiany widać od razu na skopie i są zapamiętywane.
+**Konfiguracja (⌘,) → Skop i wodospad** zmienia wygląd skopu RF. Zmiany widać od razu na skopie i są zapamiętywane.
 
 **Kolory waterfalla:** Klasyczna, **Turbo (SDR)** (granatowy szum, sygnały od zieleni do czerwieni – jak w nowoczesnych programach SDR), **Inferno** (fiolet → pomarańcz → biel), Ogień, Morska, Zielony fosfor, Tęcza, Skala szarości – kliknij podgląd palety. Zmiana przemalowuje od razu całą historię waterfalla. „Ta sama paleta dla widma audio” stosuje ją też w zakładce WIDMO AUDIO.
 

@@ -33,5 +33,13 @@ macOS asks for microphone access on first use – permission is also needed to r
 - **Transmit equalizer (TX)** – 12 bands (60, 100, 160, 250, 400, 630 Hz, 1, 1.4, 1.8, 2.3, 2.8, 3.3 kHz), ±12 dB, for the Mac microphone and the remote panel microphone (audio over USB to the radio). Presets: **Flat**, **DX – punch** (lows cut, 1.4–2.8 kHz boosted – readability in noise and pile-ups), **Ragchew – full voice**, **Contest**; moving a slider – “Custom”. The equalizer changes the tone, not the loudness (the whole is lowered by the largest boost – it does not overdrive the path); set the level with MIC GAIN in the radio. The FT-710 has its own microphone equalizer – start with it flat so the two do not add up. Watch ALC and preferably listen on a second receiver or a WebSDR.
 - **Automatic monitoring restart:** when macOS stops audio (e.g. after a monitor with speakers goes to sleep, after the Mac wakes or an audio device change), the program restarts monitoring itself – and with it the audio spectrum and the FT8 waterfall, which are fed by the same audio. It also checks every 5 s that audio from the radio is flowing. No need to turn monitoring off and on by hand.
 
+**Listening filter** (the **AUDIO SPECTRUM** tab)
+
+- **Band-pass filter on the Mac:** steep (from the edge to −85 dB in about 100 Hz), no phase distortion, 16 ms delay. It affects only what you hear – the decoders (FT8, PSK, RTTY, CW, SSTV) get the full audio.
+- **Presets:** SSB 300–2700 Hz, SSB narrow 400–2400 Hz, CW 500 / 200 / 100 Hz (around the CW tone, the same as APF), Data 200–3000 Hz. **Drag the yellow edges** on the spectrum to adjust the band – outside it the spectrum is dimmed.
+- **Notches:** **double-click** the spectrum at a whistle or carrier to add a deep, narrow (about 40 Hz) notch – a red line; double-click it again to remove it. Up to 6 at once; **Remove notches** – all of them.
+- **On the RF scope** (the main waterfall) the filter band is marked with a yellow strip and the notches with red lines – where they lie on the air: in USB/DATA-U above the VFO, in LSB/DATA-L below it, in CW around the VFO (by the CW tone set in the radio). In AM, FM and RTTY the band is not shown.
+- The filter works before noise reduction (NR Mac), so that one already works on the cleaned band. The settings are remembered.
+
 ---
 ← [CAT Share (WSJT-X, JTDX)](CAT-Share-WSJT-X-JTDX) · [Home](Home) · [Remote operation](Remote-operation) →

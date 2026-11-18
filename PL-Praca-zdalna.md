@@ -8,7 +8,7 @@ Sterowanie radiem z przeglądarki (iPhone, iPad, dowolny komputer).
 
 - **Układ**: na telefonie jedna kolumna; na iPadzie w poziomie i na komputerze skop szeroko po prawej, sterowanie po lewej.
 - **Język PL / EN** – przycisk w rogu (zapamiętany w przeglądarce); domyślnie język programu.
-- **Skop** ze strojeniem dotknięciem i **znakami stacji** z DX Cluster i POTA – te same kolory co na skopie w programie (obserwowany, nowy kraj, niepotwierdzony; POTA z zieloną obwódką); dotknięcie znaku stroi radio. Wyświetlanie zależy od przełączników „Stacje na skopie” w zakładce EKRAN.
+- **Skop** ze strojeniem dotknięciem i **znakami stacji** z DX Cluster i POTA – te same kolory co na skopie w programie (obserwowany, nowy kraj, niepotwierdzony; POTA z zieloną obwódką); dotknięcie znaku stroi radio. Wyświetlanie zależy od przełączników „Stacje na skopie” w **Konfiguracja → Skop i wodospad**.
 - **Pasma** pamiętają ostatnią częstotliwość i tryb (w tej przeglądarce); domyślnie fonia (LSB poniżej 10 MHz, USB powyżej), 30 m – CW.
 - **Radio**: ATT, IPO, AGC, moc (suwak), w CW prędkość klucza radia (KS); zwijane sekcje **Odbiór** (AF, RF, SQL, NB i DNR z poziomami, DNF), **Filtr** (NAR, szerokość, przesunięcie IF, notch i contour z częstotliwością), **Nadawanie** (MIC, PROC z poziomem, AMC), **Tuner i pamięci** (tuner, strojenie TUNE, komunikaty z pamięci radia M1–M5). Przy częstotliwości: VFO B, **A=B**, **A↔B**, **SPLIT**.
 - **Dziennik**: znak (dane z QRZ i „było: N QSO” jak w programie), RST (puste – domyślne dla trybu), imię, QTH, lokator, uwagi; częstotliwość i tryb z radia; zapis tą samą funkcją co w programie (wysyłka do serwisów według ustawień); lista ostatnich QSO.
@@ -22,12 +22,12 @@ Sterowanie radiem z przeglądarki (iPhone, iPad, dowolny komputer).
 
 ### Przez Tailscale (z nadawaniem)
 
-1. Zakładka **ZDALNIE**: ustaw hasło (min. 8 znaków; przechowywane w pęku kluczy macOS, jak pozostałe hasła programu) i włącz serwer. Stan przełączników (serwer, nadawanie zdalne, sieć domowa) jest zapamiętywany – po ponownym uruchomieniu serwer włącza się sam; jeśli zostawisz „Pozwól na nadawanie zdalne”, operator z hasłem może nadawać od razu po starcie programu.
+1. **Konfiguracja (⌘,) → Praca zdalna**: ustaw hasło (min. 8 znaków; przechowywane w pęku kluczy macOS, jak pozostałe hasła programu) i włącz serwer. Stan przełączników (serwer, nadawanie zdalne, sieć domowa) jest zapamiętywany – po ponownym uruchomieniu serwer włącza się sam; jeśli zostawisz „Pozwól na nadawanie zdalne”, operator z hasłem może nadawać od razu po starcie programu.
 2. Jednorazowo w Terminalu: `tailscale serve --bg 8710`. Jeśli Terminal odpowiada „command not found: tailscale”, aplikacja Tailscale nie dodała polecenia do ścieżki – użyj pełnej ścieżki: `/Applications/Tailscale.app/Contents/MacOS/Tailscale serve --bg 8710`, albo (wersja Standalone) zainstaluj polecenie w ustawieniach aplikacji Tailscale (integracja z wierszem poleceń), albo dodaj do `~/.zshrc` alias: `alias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"`.
 3. Na telefonie z Tailscale otwórz `https://<nazwa-maca>.<tailnet>.ts.net`, podaj hasło, dotknij „Włącz audio”.
 4. Nadawanie wymaga na stacji zaznaczenia **Pozwól na nadawanie zdalne**.
 
-**Przez internet bez Tailscale – tunel Cloudflare** (zakładka ZDALNIE)
+**Przez internet bez Tailscale – tunel Cloudflare** (Konfiguracja → Praca zdalna)
 
 - Telefon potrzebuje tylko przeglądarki (Safari) – bez aplikacji i konta. Na Macu jednorazowo w Terminalu: `brew install cloudflared` (bezpłatny program Cloudflare).
 - Hasło pracy zdalnej musi mieć co najmniej **12 znaków** (adres jest publiczny). **Uruchom tunel** – po chwili pojawia się adres `https://….trycloudflare.com` z **kodem QR** (zeskanuj aparatem iPhone'a), **Kopiuj** i **Otwórz**. Opcja „Uruchamiaj razem z pracą zdalną”.

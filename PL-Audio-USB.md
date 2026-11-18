@@ -33,5 +33,13 @@ macOS pyta o dostęp do mikrofonu przy pierwszym użyciu – zgoda jest potrzebn
 - **Korektor nadawania (TX)** – 12 pasm (60, 100, 160, 250, 400, 630 Hz, 1; 1,4; 1,8; 2,3; 2,8; 3,3 kHz), ±12 dB, dla mikrofonu Maca i mikrofonu panelu zdalnego (dźwięk przez USB do radia). Gotowe ustawienia: **Płasko**, **DX – przebicie** (obcięte niskie, podbite 1,4–2,8 kHz – czytelność w szumie i pile-upie), **Rozmowa – pełny głos**, **Zawody**; ruszenie suwaka – „Własne”. Korektor zmienia barwę, nie głośność (całość ściszana o największe podbicie – nie przesteruje toru); poziom ustaw MIC GAIN w radiu. FT-710 ma własny korektor mikrofonu – na początek ustaw go płasko, żeby oba się nie sumowały. Sprawdzaj ALC i najlepiej odsłuch na drugim odbiorniku albo WebSDR.
 - **Samoczynne wznowienie odsłuchu:** gdy macOS zatrzyma dźwięk (np. po uśpieniu monitora z głośnikami, wybudzeniu Maca albo zmianie urządzeń audio), program sam uruchamia odsłuch od nowa – a z nim widmo audio i wodospad FT8, które karmi ten sam dźwięk. Dodatkowo co 5 s sprawdza, czy dźwięk z radia płynie. Nie trzeba ręcznie wyłączać i włączać odsłuchu.
 
+**Filtr odsłuchu** (zakładka **WIDMO AUDIO**)
+
+- **Filtr pasmowy na Macu:** stromy (od krawędzi do −85 dB w ok. 100 Hz), bez zniekształceń fazy, opóźnienie 16 ms. Działa tylko na to, co słychać – dekodery (FT8, PSK, RTTY, CW, SSTV) dostają pełny dźwięk.
+- **Ustawienia:** SSB 300–2700 Hz, SSB wąskie 400–2400 Hz, CW 500 / 200 / 100 Hz (wokół tonu CW, tego samego co APF), Dane 200–3000 Hz. **Przeciągnij żółte krawędzie** na widmie, żeby dopasować pasmo – poza nim widmo jest przyciemnione.
+- **Wycięcia:** **dwuklik** na widmie w miejscu gwizdu albo nośnej dodaje głębokie, wąskie (ok. 40 Hz) wycięcie – czerwona linia; ponowny dwuklik na niej usuwa wycięcie. Do 6 naraz; **Usuń wycięcia** – wszystkie.
+- **Na skopie RF** (główny wodospad) pasmo filtra jest zaznaczone żółtym pasem, a wycięcia czerwonymi liniami – w miejscu, gdzie leżą w eterze: w USB/DATA-U powyżej VFO, w LSB/DATA-L poniżej, w CW wokół VFO (według tonu CW ustawionego w radiu). W AM, FM i RTTY pasma nie widać.
+- Filtr pracuje przed redukcją szumu (NR Mac), więc ta działa już na oczyszczonym paśmie. Ustawienia są zapamiętywane.
+
 ---
 ← [CAT Share (WSJT-X, JTDX)](PL-CAT-Share-WSJT-X-JTDX) · [Strona główna](Home) · [Praca zdalna](PL-Praca-zdalna) →
