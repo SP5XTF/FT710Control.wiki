@@ -32,7 +32,7 @@ Polski / English is selected in the status bar. The change is immediate and does
 
 **Configuration** (program menu → **Configuration…**, ⌘,)
 
-- All settings in one window, with a description of each section: **Station** (profile, QRZ/HamQTH accounts), **Radio and CAT** (port, speed, automatic connection, transmit time limit), **Scope and waterfall**, **Log and services** (LoTW, eQSL, QRZ, Club Log, HRDLog, WRL), **Alerts**, **CAT Share**, **Remote operation** (with the Cloudflare tunnel) and **Program** (language, updates, settings backup, diagnostic report).
+- All settings in one window, with a description of each section: **Station** (profile, QRZ/HamQTH accounts), **Radio and CAT** (port, speed, automatic connection, transmit time limit), **Scope and waterfall**, **DX Cluster** (node, login, filters), **FT8/FT4** (sequence options, PSKReporter), **CW – keying** (port line or the radio's keyer, radio check), **Log and services** (LoTW, eQSL, QRZ, Club Log, HRDLog, WRL), **Alerts**, **CAT Share**, **Remote operation** (with the Cloudflare tunnel) and **Program** (language, updates, settings backup, diagnostic report).
 - The former DISPLAY, CAT SHARE and REMOTE tabs are now Configuration sections. Operating settings (e.g. FT8 options, CW keying, DSP filters) also stay in the tabs where they are needed while operating.
 
 ---

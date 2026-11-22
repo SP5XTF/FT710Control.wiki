@@ -32,7 +32,7 @@ Polski / English wybierasz w pasku stanu. Zmiana działa od razu, bez rozłącza
 
 **Konfiguracja** (menu programu → **Konfiguracja…**, ⌘,)
 
-- Wszystkie ustawienia w jednym oknie, z opisem każdego działu: **Stacja** (profil, konta QRZ/HamQTH), **Radio i CAT** (port, prędkość, automatyczne łączenie, limit czasu nadawania), **Skop i wodospad**, **Dziennik i serwisy** (LoTW, eQSL, QRZ, Club Log, HRDLog, WRL), **Alerty**, **CAT Share**, **Praca zdalna** (z tunelem Cloudflare) i **Program** (język, aktualizacje, kopia ustawień, raport diagnostyczny).
+- Wszystkie ustawienia w jednym oknie, z opisem każdego działu: **Stacja** (profil, konta QRZ/HamQTH), **Radio i CAT** (port, prędkość, automatyczne łączenie, limit czasu nadawania), **Skop i wodospad**, **DX Cluster** (węzeł, logowanie, filtry), **FT8/FT4** (opcje sekwencji, PSKReporter), **CW – kluczowanie** (linia portu albo klucz radia, sprawdzenie radia), **Dziennik i serwisy** (LoTW, eQSL, QRZ, Club Log, HRDLog, WRL), **Alerty**, **CAT Share**, **Praca zdalna** (z tunelem Cloudflare) i **Program** (język, aktualizacje, kopia ustawień, raport diagnostyczny).
 - Dawne zakładki EKRAN, CAT SHARE i ZDALNIE są teraz działami Konfiguracji. Ustawienia pracy (np. opcje FT8, kluczowanie CW, filtry DSP) zostają też w zakładkach, gdzie są potrzebne przy pracy.
 
 ---
