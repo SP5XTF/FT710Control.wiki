@@ -4,7 +4,7 @@
 
 **„Brak odpowiedzi” po połączeniu** – wybierz drugi port z pary, sprawdź CAT RATE = 38400 w radiu i prędkość w pasku stanu.
 
-**Skop: „Nie znaleziono libft4222.dylib”** – w programie z obrazu .dmg biblioteki są wbudowane: pobierz program ponownie z GitHuba. Przy programie zbudowanym ze źródeł zainstaluj obie biblioteki FTDI (libft4222 i libftd2xx) w `/usr/local/lib` i zdejmij kwarantannę (`xattr`). **„Nie można otworzyć FT4222”** – SCU-LAN10 = ON, ponowne podłączenie USB, żaden inny program nie używa skopu.
+**Skop: „Brak biblioteki FTDI do skopu (libft4222)”** – w programie z obrazu .dmg biblioteki są wbudowane: pobierz program ponownie z GitHuba. Przy programie zbudowanym ze źródeł zainstaluj obie biblioteki FTDI (libft4222 i libftd2xx) w `/usr/local/lib` i zdejmij kwarantannę (`xattr`). **„Nie można otworzyć FT4222”** – SCU-LAN10 = ON, ponowne podłączenie USB, żaden inny program nie używa skopu.
 
 **macOS pyta o hasło do pęku kluczy (QRZ)** – kliknij „Zawsze pozwalaj”. Po każdej nowej kompilacji programu macOS pyta ponownie (traktuje ją jak nowy program).
 
