@@ -1,1 +1,1 @@
-*Generated from the built-in help of FT-710 Control 0.9.9-beta – do not edit here; changes go into the program (Help.swift) and `tools/make_wiki.py`. · Wygenerowane z pomocy programu – nie edytuj tutaj.*
+CAT2RIG · [Releases](https://github.com/SP5XTF/CAT2RIG/releases) · [Issues](https://github.com/SP5XTF/CAT2RIG/issues) · MIT License · 73 de SP5XTF!
