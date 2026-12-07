@@ -1,28 +1,73 @@
-# CAT2RIG
+# FT-710 Control
 
-**CAT2RIG** is a native macOS app that connects to your transceiver over CAT and shares it with WSJT-X, JTDX, fldigi and loggers as a **Hamlib NET rigctl** server – like flrig or rigctld, but small and native.
+**A native macOS station program for the Yaesu FT-710** – rig control, RF scope and waterfall, FT8/FT4
+(including Fox/Hound), logbook with QSL confirmations and awards, DX Cluster, POTA, contests, CW/RTTY/SSTV and
+remote operation from an iPhone or iPad browser.
 
-🇵🇱 [Wersja polska](PL-Strona-glowna)
+> **Public beta 0.9.10-beta.** Download: [Releases](https://github.com/sp5xtf/FT710Control/releases) · Bug reports: [Issues](https://github.com/sp5xtf/FT710Control/issues) ·
+> Requirements: macOS 13 or later, Apple Silicon, Yaesu FT-710 over USB.
 
-## What's new in 1.7.0
-- **Hamlib built in** – switch *Driver* to Hamlib for any of 300+ radios, nothing to install → [Hamlib driver](Hamlib-Driver)
-- **S-meter and power meter** in the main window → [Configuration](Configuration#window)
+This documentation is the program's built-in help (menu **Help → FT-710 Control Help**, ⌘?), in English and Polish.
 
-All versions: [Changelog](Changelog) · Downloads: [Releases](https://github.com/SP5XTF/CAT2RIG/releases)
+## English
 
-## Start here
-1. [Installation](Installation)
-2. [Configuration](Configuration) – model, port, PTT
-3. [WSJT-X and other programs](WSJT-X-Setup)
-4. Notes for your radio: [Icom and Xiegu](Icom-and-Xiegu) · [Yaesu](Yaesu) · [Kenwood and Elecraft](Kenwood-and-Elecraft)
-5. Something wrong? [Troubleshooting](Troubleshooting) · [FAQ](FAQ)
+- [Getting started](Getting-started)
+- [Station profile](Station-profile)
+- [VFO and tuning](VFO-and-tuning)
+- [Filter, AGC and noise reduction](Filter-AGC-and-noise-reduction)
+- [Transmitting and safety](Transmitting-and-safety)
+- [RF scope and waterfall](RF-scope-and-waterfall)
+- [Display – colours and 3D mode](Display-colours-and-3D-mode)
+- [Logbook, QRZ.com and map](Logbook-QRZ-com-and-map)
+- [Online services (LoTW, QRZ, eQSL, WRL…)](Online-services-LoTW-QRZ-eQSL-WRL)
+- [DX Cluster](DX-Cluster)
+- [SSTV – images](SSTV-images)
+- [CW – decoder and sending](CW-decoder-and-sending)
+- [Propagation](Propagation)
+- [RTTY – decoder and sending](RTTY-decoder-and-sending)
+- [FT8 and FT4](FT8-and-FT4)
+- [PSK31 and PSK63](PSK31-and-PSK63)
+- [Tools: SWR sweep and who hears me](Tools-SWR-sweep-and-who-hears-me)
+- [POTA – Parks on the Air](POTA-Parks-on-the-Air)
+- [Alerts](Alerts)
+- [Contests – scoring and Cabrillo](Contests-scoring-and-Cabrillo)
+- [CAT Share (WSJT-X, JTDX)](CAT-Share-WSJT-X-JTDX)
+- [USB audio](USB-audio)
+- [Remote operation](Remote-operation)
+- [Diagnostics](Diagnostics)
+- [Shortcuts](Shortcuts)
+- [Troubleshooting](Troubleshooting)
+- [About](About)
 
-## Supported radios
-**41 models**: Icom (IC-706MKIIG … IC-7610, IC-9700), Xiegu (G90, X6100, X5105, X108G), Yaesu (FT-991A, FT-891, FT-710, FTDX series, FT-817/857/897 …), Kenwood (TS-590, TS-480, TS-2000), Elecraft (K2, K3, KX2/KX3, K4), QRP Labs (QDX/QCX/QMX) and (tr)uSDX.
+## Po polsku
 
-**Any other radio:** 300+ more models through the built-in [Hamlib driver](Hamlib-Driver) – nothing to install.
+**FT-710 Control** – program stacyjny dla Yaesu FT-710 na macOS. Dokumentacja to wbudowana pomoc programu
+(menu **Pomoc**, ⌘?).
 
-➡ **[Full table with CI-V addresses, baud rates, CAT PTT, DATA mode and Hamlib numbers](Supported-Radios)**
-
-## For developers
-[Building from source](Building-from-Source) · [Developer guide](Developer-Guide) – architecture, adding a radio, tests, releases.
+- [Pierwsze kroki](PL-Pierwsze-kroki)
+- [Profil stacji](PL-Profil-stacji)
+- [VFO i strojenie](PL-VFO-i-strojenie)
+- [Filtr, AGC i redukcja szumów](PL-Filtr-AGC-i-redukcja-szumow)
+- [Nadawanie i bezpieczeństwo](PL-Nadawanie-i-bezpieczenstwo)
+- [Skop RF i waterfall](PL-Skop-RF-i-waterfall)
+- [Ekran – kolory i tryb 3D](PL-Ekran-kolory-i-tryb-3D)
+- [Dziennik, QRZ.com i mapa](PL-Dziennik-QRZ-com-i-mapa)
+- [Usługi online (LoTW, QRZ, eQSL, WRL…)](PL-Uslugi-online-LoTW-QRZ-eQSL-WRL)
+- [DX Cluster](PL-DX-Cluster)
+- [SSTV – obrazy](PL-SSTV-obrazy)
+- [CW – dekoder i nadawanie](PL-CW-dekoder-i-nadawanie)
+- [Propagacja](PL-Propagacja)
+- [RTTY – dekoder i nadawanie](PL-RTTY-dekoder-i-nadawanie)
+- [FT8 i FT4](PL-FT8-i-FT4)
+- [PSK31 i PSK63](PL-PSK31-i-PSK63)
+- [Narzędzia: pomiar SWR i kto mnie słyszy](PL-Narzedzia-pomiar-SWR-i-kto-mnie-slyszy)
+- [POTA – Parki w eterze](PL-POTA-Parki-w-eterze)
+- [Alerty](PL-Alerty)
+- [Zawody – punktacja i Cabrillo](PL-Zawody-punktacja-i-Cabrillo)
+- [CAT Share (WSJT-X, JTDX)](PL-CAT-Share-WSJT-X-JTDX)
+- [Audio USB](PL-Audio-USB)
+- [Praca zdalna](PL-Praca-zdalna)
+- [Diagnostyka](PL-Diagnostyka)
+- [Skróty](PL-Skroty)
+- [Rozwiązywanie problemów](PL-Rozwiazywanie-problemow)
+- [O programie](PL-O-programie)

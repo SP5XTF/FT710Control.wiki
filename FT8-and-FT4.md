@@ -15,7 +15,7 @@ The **FT8/FT4** tab: receiving and transmitting FT8 (15 s cycle) and FT4 (7.5 s 
 - While the FT8/FT4 tab is open, the waterfall takes the **place of the RF scope** (about 72 s, almost 5 cycles) – the station lists get the whole tab panel. The scope returns when you switch to another tab.
 - Newest line at the top; the grey line with a UTC time marks the start of a cycle. Scale 0–3200 Hz.
 - **Left button** – receive frequency (green marker), **right button** or **Shift+click** – transmit frequency (red, dashed; on the scale the TX bracket sits above the RX bracket). Markers can be **dragged**. In the TRANSMIT panel: the **TX** field with 10 Hz steps, plus **TX = RX** and **RX = TX**. A change during transmission applies from the next period.
-- Where to transmit: when calling CQ pick a clear spot in the waterfall (no signals for a few periods); when answering a CQ you can transmit on the station's frequency (default – double-click moves TX there) or off to the side (**Hold TX**).
+- Where to transmit: when calling CQ pick a clear spot in the waterfall (no signals for a few periods); when answering a CQ you can transmit on the station's frequency (default – double-click moves TX there) or off to the side (**Hold Tx Freq**).
 - The waterfall brightness (☼) and contrast (◑) sliders – in the top row, next to the band buttons (together with **TX level**).
 
 ### Lists
@@ -59,7 +59,7 @@ How it is determined:
 - **Auto sequence:** after each period the program picks the next message: locator → report (Tx2), report → R+report (Tx3), R+report → RR73 (Tx4), RRR/RR73 → 73 (Tx5). When several stations answer your CQ at once, the choice is set in **Several callers**: strongest (highest SNR), weakest, **farthest** or nearest. Distance is measured from your locator: from the locator in the station's message, from the locator it sent earlier (CQ, Tx1) in this session, or otherwise from the country's position (cty.dat). With equal or unknown distance the higher SNR wins. During a QSO other callers are skipped (they show in red). The sequence options are under the **Options…** button in the transmit panel (a summary of the current settings below it). **Call limit** (3, 5, 9 or no limit; 5 by default): the program calls a station that does not answer this many times in a row (call and R-report), then stops transmitting with the message “… did not answer after N calls”; each answer from that station starts the count again, CQ has no limit (the watchdog takes care of it – 6 min). **After a QSO, answer the next caller** (on by default): after a QSO started from your CQ, transmitting does not stop – in the next period the program answers the next calling station (per “Several callers”), and if nobody calls it returns to CQ; a “73” from the station of the QSO just logged does not get in the way. After a QSO from your own call (S&P), “Disable TX after 73” applies.
 - **Logbook:** after RR73 or 73 is sent the QSO is logged (once per station): FT8, or MFSK/FT4; frequency = dial + transmit tone; reports, locator, country, zones, distance. Then TX turns off (**Disable TX after 73**) – if the station missed your RR73 and repeats the report, click **Start TX** and RR73 goes out again (without a second log entry).
 - **Period:** 1st = :00 and :30, 2nd = :15 and :45 (FT4: every 7.5 s). PTT is keyed at the start of the period and audio starts 0.5 s later – as in WSJT-X (DT = 0). Starting TX up to 2 s into a period still transmits in it (with the beginning cut).
-- **Hold TX** – double-click does not move the transmit frequency (split, Shift+click the waterfall). Without it you transmit on the called station's frequency.
+- **Hold Tx Freq** – double-click does not move the transmit frequency (split, Shift+click the waterfall). Without it you transmit on the called station's frequency.
 - **Safety:** **Halt** stops immediately; turning **Start TX** off lets the current message finish. Withdrawing “Enable TX”, disconnecting the radio, changing band or mode – immediate stop. The **watchdog** turns TX off after 6 min without your action (every click or QSO progress restarts it). The radio's transmit time limit also applies.
 
 ### PSKReporter
@@ -67,6 +67,15 @@ How it is determined:
 - The **PSKReporter** switch (below the waterfall, on by default) reports received stations to pskreporter.info – so transmitting stations can see on the map where they are heard. This is what “Enable PSK Reporter Spotting” does in WSJT-X; if WSJT-X runs in parallel on the same audio, enable reporting in only one program.
 - Following the service rules: a packet at most every 5 minutes (with a random offset), each station at most once per hour per band and mode, a single UDP socket, frequency = dial + tone. Only calls decoded directly are reported – not those expanded from a `<…>` hash, nor your own messages.
 - Requires your call and locator in the station profile and a radio connection (frequency). The **antenna** field – an optional antenna description. The number next to it is stations reported since start-up; the tooltip shows the time of the last upload.
+
+### GridTracker and JTAlert
+
+- FT-710 Control sends UDP data in the WSJT-X format, so GridTracker, JTAlert and similar programs see it as another WSJT-X instance named “FT-710 Control”.
+- To enable: **Configuration → FT8/FT4 → Send decodes and QSOs to GridTracker / JTAlert**; address `127.0.0.1`, port **2238**. In GridTracker set **Settings → General → UDP Port** (receiving from WSJT-X) to 2238. After the first FT8 cycle stations appear on the GridTracker map.
+- Port 2238 instead of the standard 2237 is deliberate: on 2237 FT-710 Control itself receives QSOs from WSJT-X/JTDX, and two programs cannot listen on the same port.
+- Sent to GridTracker: status (frequency, mode, DX station, transmitting), every FT8/FT4 decode and logged QSOs (QSO Logged and Logged ADIF) – GridTracker marks them as worked.
+- From GridTracker: **double-clicking a station** calls it like double-clicking a decode (transmitting still needs “Enable TX”), **Halt Tx** stops transmitting at once.
+- If FT-710 Control already uploads QSOs to LoTW, QRZ or Club Log, do not enable the same in GridTracker – they would be uploaded twice.
 
 ### Decoder
 

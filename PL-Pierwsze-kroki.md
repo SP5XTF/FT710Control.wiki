@@ -26,6 +26,8 @@ Polski / English wybierasz w pasku stanu. Zmiana działa od razu, bez rozłącza
 ### Układ okna – mniejsze ekrany
 
 - **Wysokość dolnego panelu** (zakładki) zmieniasz, przeciągając uchwyt nad paskiem zakładek – wysokość jest zapamiętywana. **Dwuklik na uchwycie** albo **⌥⌘B** (menu Widok) zwija panel do samego paska zakładek; kliknięcie zakładki rozwija go z powrotem.
+- **Zakładki w osobnych oknach**: przycisk ⧉+ obok zakładek otwiera bieżącą zakładkę (DX CLUSTER, FT8/FT4, CW, POTA, PROPAGACJA, WIDMO AUDIO…) w osobnym oknie – można je postawić obok albo na drugim monitorze. Odpięta zakładka ma na pasku znak ↗, a jej kliknięcie wyciąga okno na wierzch. **Do okna głównego** w oknie zakładki przypina ją z powrotem. Wybór jest zapamiętywany; listę zakładek w oknach znajdziesz też w **Konfiguracja → Program**. DZIENNIK i AUDIO zostają zawsze w oknie głównym.
+- **Karty okien**: przycisk ⧉ w oknie zakładki albo na pasku okien Dziennika, Pomiaru SWR, Kto mnie słyszy, Dziennika CAT, Konfiguracji i Pomocy dołącza to okno jako **kartę** do innego (np. DX Cluster + POTA w jednym oknie) i odłącza je z powrotem. Okna same się nie łączą.
 - **Ramki lewej kolumny** (Pasmo, Tryb, RX DSP / Filtr, AGC, NR Mac) zwijasz kliknięciem tytułu – rzadko używane nie zabierają miejsca; stan jest zapamiętywany.
 - Gdy kolumna się nie mieści, widać pasek przewijania. Przy niskim oknie dolny panel sam oddaje miejsce górze (VFO, wskaźniki, skop).
 - **Wąskie okno** (od 1280 pt – mieści się na MacBooku Air bez zewnętrznego monitora): VFO-B pokazuje się jednym wierszem pod VFO-A (częstotliwość, tryb, TX przy SPLIT), a zakładki, które się nie mieszczą, są w menu **WIĘCEJ ▾** na końcu paska (wybrana pokazuje tam swoją nazwę).

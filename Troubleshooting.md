@@ -1,26 +1,30 @@
 # Troubleshooting
 
-Tick **Show CAT frames** in CAT2RIG first – the log then shows everything sent to (`TX`) and received from (`RX`) the radio. With the **Hamlib** driver the details go to `~/Library/Logs/CAT2RIG/hamlib.log`.
+*[Wersja polska](PL-Rozwiazywanie-problemow)*
 
-| Symptom | What to check |
-|---|---|
-| “Radio not responding”, only `TX` in the log | baud rate, CI-V address, CAT settings in the radio menu; Yaesu: RTS/CTS and CAT RTS |
-| No `RX` at all | wrong port (try the interface's other port), cable, USB driver |
-| Port name changed after a reboot | CAT2RIG (1.7.1+) finds the interface by its USB serial number; after updating, start once manually with the right port |
-| Port busy | flrig, rigctld or WSJT-X (with a serial port set) holds the port – close it |
-| WSJT-X: *Connection refused* | CAT2RIG not started or different TCP port |
-| WSJT-X: *cannot open PTT device* | set **PTT Method: CAT** in WSJT-X |
-| Radio doesn't follow band changes | LOCK on the radio; check the log for `RPRT -9` |
-| WSJT-X keeps changing the mode | radio has no DATA mode – set **Mode: USB** in WSJT-X |
-| Slow reaction | look for “Slow radio response” in the log |
-| PTT lamp lights but the radio doesn't transmit | RTS ↔ DTR, wrong PTT port, or use CAT PTT |
-| Radio not on the model list | set **Driver: Hamlib** and pick it from the Hamlib menu ([Hamlib driver](Hamlib-Driver)) |
-| Built-in driver misbehaves | try the same radio with **Driver: Hamlib** and report the difference |
-| *Hamlib not available* | the app was built without Hamlib – download the release DMG or run `bash scripts/build_hamlib.sh` |
-| S / PO meter shows “—” | the radio (or driver) doesn't report the value – e.g. IC-706MKIIG has no power meter, Kenwood/Elecraft meters only via Hamlib |
+**“No response” after connecting** – choose the other port of the pair, check CAT RATE = 38400 on the radio and the speed in the status bar.
 
-## Log codes
-`RPRT 0` OK · `-1` invalid argument · `-5` radio not responding · `-9` rejected by the radio · `-11` command not supported
+**Scope: “FTDI library for the scope (libft4222) is missing”** – in the program from the .dmg image the libraries are built in: download the program again from GitHub. For a program built from source install both FTDI libraries (libft4222 and libftd2xx) in `/usr/local/lib` and remove the quarantine flag (`xattr`). **“Cannot open the FT4222”** – SCU-LAN10 = ON, replug USB, no other program is using the scope.
 
-## Reporting a problem
-[Open an issue](https://github.com/SP5XTF/CAT2RIG/issues/new/choose) with: CAT2RIG version (bottom of the window), macOS version, radio model, interface, baud rate, PTT settings in CAT2RIG and the client, and the log with *Show CAT frames* ticked (with the Hamlib driver also `~/Library/Logs/CAT2RIG/hamlib.log`).
+**macOS asks for the Keychain password (QRZ)** – click “Always Allow”. After every new build macOS asks again (it treats it as a new program).
+
+**Greyed-out control** – the radio did not answer its command; details in the Help → CAT log window.
+
+**No audio from the radio** – microphone permission for the program (System Settings → Privacy & Security → Microphone), the correct “From radio (RX)” device.
+
+**Waterfall stutters** – check the counters in the status bar (“Diagnostics” topic) and include them in your report.
+
+**DX Cluster does not connect** – try another node from the menu; node messages are shown in the console.
+
+**The CW key does not transmit** – check on the radio: CW mode, BK-IN on, PC KEYING = DTR (or RTS, matching the program); in the program the key port = the radio's second port (not the CAT port). “Cannot open the key port” – the port is used by another program (e.g. WSJT-X set to PTT on that port).
+
+**The CW decoder prints garbage** – check the SNR (bar in the CW tab) and pick the station by clicking the spectrum; with several stations close together, narrow the radio filter (RX BW).
+
+**Restoring the logbook** – in the logbook window click **Restore from backup…** and choose a backup. Manually: backups are in `~/Library/Application Support/FT710Control/` (`logbook-kopia.json`, `logbook-przed-….json`) – quit the program, rename the chosen backup to `logbook.json` and start the program again. If the Mac's disk failed: daily backups are in iCloud Drive (folder **FT-710 Control/Kopie dziennika**) – on a new computer restore them with **Restore from backup…**, and `dziennik-najnowszy.adi` can be imported into any program.
+
+**Diagnostic report** (menu **Help → Save diagnostic report…**)
+
+- One text file to attach to a bug report on GitHub (Issues): program version, macOS, Mac model, the radio connection state, the latest CAT and scope log entries, audio devices, the FT8, remote operation and CAT Share state, and the settings – **without passwords**. Save it right after the problem occurs, before quitting the program.
+
+---
+← [Shortcuts](Shortcuts) · [Home](Home) · [About](About) →

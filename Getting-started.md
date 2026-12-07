@@ -26,6 +26,8 @@ Polski / English is selected in the status bar. The change is immediate and does
 ### Window layout – smaller screens
 
 - Change the **height of the bottom panel** (tabs) by dragging the handle above the tab bar – the height is remembered. **Double-click the handle** or **⌥⌘B** (View menu) collapses the panel to the tab bar alone; clicking a tab expands it again.
+- **Tabs in separate windows**: the ⧉+ button next to the tabs opens the current tab (DX CLUSTER, FT8/FT4, CW, POTA, PROPAGATION, AUDIO SPECTRUM…) in a separate window – place it alongside or on a second display. A detached tab shows ↗ in the tab bar, and clicking it brings its window to the front. **To main window** in the tab window docks it back. The choice is remembered; the list of detached tabs is also in **Configuration → Program**. LOG and AUDIO always stay in the main window.
+- **Window tabs**: the ⧉ button in a tab window or in the title bar of the Logbook, SWR sweep, Who hears me, CAT log, Configuration and Help windows adds that window as a **tab** to another one (e.g. DX Cluster + POTA in one window) and detaches it again. Windows never merge on their own.
 - Collapse the **left column boxes** (Band, Mode, RX DSP / Filter, AGC, NR Mac) by clicking their title – rarely used ones take no space; the state is remembered.
 - When a column does not fit, a scroll bar is shown. In a low window the bottom panel gives room to the top by itself (VFO, meters, scope).
 - **Narrow window** (from 1280 pt – fits a MacBook Air without an external monitor): VFO-B is shown as one row under VFO-A (frequency, mode, TX with SPLIT), and tabs that do not fit are in the **MORE ▾** menu at the end of the bar (the selected one shows its name there).

@@ -15,7 +15,7 @@ Zakładka **FT8/FT4**: odbiór i nadawanie emisji FT8 (cykl 15 s) i FT4 (cykl 7,
 - Gdy otwarta jest zakładka FT8/FT4, wodospad zajmuje **miejsce skopu RF** (ok. 72 s, prawie 5 cykli) – listy stacji mają wtedy cały panel zakładki. Po przejściu do innej zakładki skop wraca.
 - Najnowszy wiersz u góry; szara linia z czasem UTC to początek cyklu. Skala 0–3200 Hz.
 - **Lewy przycisk** – częstotliwość odbioru (zielony znacznik), **prawy przycisk** albo **Shift+kliknięcie** – nadawania (czerwony, przerywany; na skali klamra TX jest nad klamrą RX). Znaczniki można **przeciągać**. W panelu NADAWANIE: pole **TX** z krokiem 10 Hz oraz **TX = RX** i **RX = TX**. Zmiana w trakcie nadawania obowiązuje od następnego cyklu.
-- Gdzie nadawać: przy wołaniu CQ wybierz w wodospadzie wolne miejsce (bez sygnałów przez kilka cykli); przy odpowiadaniu na CQ możesz nadawać na częstotliwości stacji (domyślnie – dwuklik przenosi tam TX) albo z boku (**Trzymaj TX**).
+- Gdzie nadawać: przy wołaniu CQ wybierz w wodospadzie wolne miejsce (bez sygnałów przez kilka cykli); przy odpowiadaniu na CQ możesz nadawać na częstotliwości stacji (domyślnie – dwuklik przenosi tam TX) albo z boku (**Trzymaj częstotliwość TX** – jak „Hold Tx Freq” w WSJT-X).
 - Suwaki jasności (☼) i kontrastu (◑) wodospadu – w górnym rzędzie, obok przycisków pasm (razem z **Poziomem TX**).
 
 ### Listy
@@ -59,7 +59,7 @@ Jak to jest liczone:
 - **Auto-sekwencja:** po każdym cyklu program sam wybiera następny komunikat: lokator → raport (Tx2), raport → R+raport (Tx3), R+raport → RR73 (Tx4), RRR/RR73 → 73 (Tx5). Gdy na Twoje CQ odpowiada kilka stacji naraz, wybór ustawiasz w **Kilku wołających**: najsilniejszy (najwyższy SNR), najsłabszy, **najdalej** albo najbliżej. Odległość liczona od Twojego lokatora: z lokatora w komunikacie stacji, z lokatora, który podała wcześniej (CQ, Tx1) w tej sesji, a bez niego – z położenia kraju (cty.dat). Przy równej albo nieznanej odległości rozstrzyga wyższy SNR. W trakcie QSO pozostali wołający są pomijani (świecą na czerwono). Opcje sekwencji są pod przyciskiem **Opcje…** w panelu nadawania (pod nim podsumowanie aktualnych ustawień). **Limit wywołań** (3, 5, 9 albo bez limitu; domyślnie 5): tyle razy z rzędu program woła stację, która nie odpowiada (wywołanie i R-raport), potem wyłącza nadawanie z komunikatem „… nie odpowiada po N wywołaniach”; każda odpowiedź tej stacji liczy od nowa, CQ nie ma limitu (pilnuje go watchdog – 6 min). **Po QSO odpowiadaj następnemu wołającemu** (domyślnie włączone): po QSO zaczętym od Twojego CQ nadawanie się nie wyłącza – w następnym cyklu program odpowiada kolejnej wołającej stacji (wg „Kilku wołających”), a gdy nikt nie woła, wraca do CQ; „73” od stacji z właśnie zapisanego QSO nie przeszkadza. Po QSO z Twojego wołania (S&P) działa „Wyłącz TX po 73”.
 - **Dziennik:** po nadaniu RR73 albo 73 QSO jest zapisywane (raz na stację): FT8, albo MFSK/FT4; częstotliwość = dial + ton nadawania; raporty, lokator, kraj, strefy, odległość. Potem TX się wyłącza (**Wyłącz TX po 73**) – gdy stacja nie usłyszała RR73 i powtarza raport, kliknij **Włącz TX**, a RR73 pójdzie jeszcze raz (bez drugiego wpisu).
 - **Cykl:** 1. = :00 i :30, 2. = :15 i :45 (FT4: co 7,5 s). PTT włącza się na początku cyklu, dźwięk zaczyna się 0,5 s później – jak w WSJT-X (DT = 0). Włączenie TX do 2 s po początku cyklu nadaje jeszcze w nim (początek obcięty).
-- **Trzymaj TX** – dwuklik nie przenosi częstotliwości nadawania (split, Shift+kliknięcie w wodospad). Bez niego nadajesz na częstotliwości wołanej stacji.
+- **Trzymaj częstotliwość TX** – dwuklik nie przenosi częstotliwości nadawania (split, Shift+kliknięcie w wodospad). Bez niego nadajesz na częstotliwości wołanej stacji.
 - **Bezpieczeństwo:** **Zatrzymaj** przerywa natychmiast; **Włącz TX** wyłączone pozwala dokończyć bieżący komunikat. Cofnięcie „Odblokuj TX”, rozłączenie radia, zmiana pasma albo trybu – natychmiastowe zatrzymanie. **Watchdog** wyłącza TX po 6 min bez Twojej reakcji (każde kliknięcie albo postęp QSO liczy się od nowa). Działa też limit czasu nadawania radia.
 
 ### PSKReporter
@@ -67,6 +67,15 @@ Jak to jest liczone:
 - Przełącznik **PSKReporter** (pod wodospadem, domyślnie włączony) zgłasza odebrane stacje do pskreporter.info – dzięki temu nadający widzą na mapie, gdzie ich słychać. To samo robi „Enable PSK Reporter Spotting” w WSJT-X; jeśli WSJT-X działa równolegle na tym samym dźwięku, włącz zgłaszanie tylko w jednym programie.
 - Zgodnie z zasadami serwisu: pakiet najwyżej co 5 minut (z losowym przesunięciem), każda stacja najwyżej raz na godzinę na danym paśmie i w danym trybie, jedno gniazdo UDP, częstotliwość = dial + ton. Zgłaszane są tylko znaki odczytane wprost – nie te rozwinięte ze skrótu `<…>`, ani Twoje własne komunikaty.
 - Wymaga znaku i lokatora w profilu stacji oraz połączenia z radiem (częstotliwość). Pole **antena** – opcjonalny opis anteny. Liczba obok to stacje zgłoszone od uruchomienia; podpowiedź pokazuje czas ostatniej wysyłki.
+
+### GridTracker i JTAlert
+
+- FT-710 Control wysyła dane UDP w formacie WSJT-X, więc GridTracker, JTAlert i podobne programy widzą go jako kolejną instancję WSJT-X o nazwie „FT-710 Control”.
+- Włączenie: **Konfiguracja → FT8/FT4 → Wysyłaj dekody i łączności do GridTracker / JTAlert**; adres `127.0.0.1`, port **2238**. W GridTracker: **Settings → General → UDP Port** (odbiór od WSJT-X) ustaw na 2238. Po pierwszym cyklu FT8 stacje pojawiają się na mapie GridTrackera.
+- Port 2238, a nie standardowy 2237, jest celowy: na 2237 FT-710 Control sam odbiera łączności z WSJT-X/JTDX, a dwa programy nie mogą słuchać na jednym porcie.
+- Do GridTrackera trafia: status (częstotliwość, tryb, stacja DX, nadawanie), każdy dekod FT8/FT4 i zapisane łączności (QSO Logged i Logged ADIF) – GridTracker oznacza je jako zrobione.
+- Z GridTrackera: **podwójne kliknięcie stacji** wywołuje ją jak podwójne kliknięcie dekodu (nadawanie nadal wymaga „Odblokuj TX”), **Halt Tx** zatrzymuje nadawanie od razu.
+- Jeśli FT-710 Control sam wysyła łączności do LoTW, QRZ czy Club Log, nie włączaj tego samego w GridTrackerze – trafiłyby tam dwa razy.
 
 ### Dekoder
 

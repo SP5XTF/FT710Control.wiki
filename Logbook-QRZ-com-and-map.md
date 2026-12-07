@@ -5,7 +5,10 @@
 **Logging a QSO** (LOG tab)
 
 - Type the call sign – after a moment QRZ data fills empty fields (name, QTH, grid). The mode follows the radio, RST follows the mode.
-- Press Enter or **Log QSO**. Frequency and band come from the radio, time is UTC (start = typing the first letter of the call).
+- Enter, ⌘↩ or **Save**; **Esc** clears the form. Frequency and band come from the radio, time is UTC (start = typing the first letter of the call; the **Start** field can be corrected, ▶ sets “now”).
+- **Duration** counts live; ■ stops the QSO end (that time is logged), ↺ resumes counting. **Web** opens the station's QRZ.com page.
+- **The QSO list under the form** narrows to the call being typed (3+ characters): all QSOs with that station and their count are shown at once; clearing the call brings back the recent QSOs. Every QSO gets the radio name (FT-710) in the ADIF **MY_RIG** field; with **Add manually…** – the name entered in that window (e.g. a second radio on 2 m).
+- The box on the right: **flag and entity**, continent, CQ and ITU zones, **distance and bearing** (short and long path – from the locator, from QRZ or from the entity's centre, then marked “≈”), the **station's local time**, and whether the station is already in the log (“New station” or the QSO count and the last one).
 - Below the form you immediately see whether the station was worked before: **NEW STATION**, **NEW BAND**, **NEW MODE** or **WORKED** (this band and mode), plus the latest QSOs with it (date, band, mode, reports). Calls with suffixes (`SP5XX/P`) are matched to the base call.
 - **The QSO being entered is kept**: the call and other fields stay when you switch to another tab and back. When the same station is logged another way (FT8 after RR73/73, a QSO from WSJT-X, CONTEST), the form clears itself and shows “Logged … at … UTC”; a different call you are typing is left untouched.
 

@@ -5,7 +5,10 @@
 **Zapis łączności** (zakładka LOG)
 
 - Wpisz znak – po chwili dane z QRZ uzupełnią puste pola (imię, QTH, lokator). Tryb dobiera się do trybu radia, RST do trybu.
-- Enter lub **Zapisz QSO**. Częstotliwość i pasmo pochodzą z radia, czas w UTC (początek = wpisanie pierwszej litery znaku).
+- Enter, ⌘↩ albo **Zapisz**; **Esc** czyści formularz. Częstotliwość i pasmo pochodzą z radia, czas w UTC (początek = wpisanie pierwszej litery znaku; pole **Początek** można poprawić, ▶ ustawia „teraz”).
+- **Czas trwania** liczy się na bieżąco; ■ zatrzymuje koniec QSO (zapisany zostanie ten czas), ↺ wznawia odliczanie. **Web** otwiera stronę stacji na QRZ.com.
+- **Lista łączności pod formularzem** zawęża się do wpisywanego znaku (od 3 znaków): widać od razu wszystkie QSO z tą stacją i ich liczbę; wyczyszczenie znaku przywraca ostatnie łączności. Każde QSO dostaje w polu ADIF **MY_RIG** nazwę radia (FT-710); przy **Dodaj ręcznie…** – nazwę wpisaną w tym oknie (np. drugie radio na 2 m).
+- Ramka po prawej: **flaga i kraj**, kontynent, strefy CQ i ITU, **odległość i azymut** (krótka i długa droga – z lokatora, z QRZ albo ze środka kraju, wtedy z „≈”), **czas lokalny stacji** oraz czy stacja była już w dzienniku („Nowa stacja” albo liczba QSO i ostatnie).
 - Pod formularzem od razu widać, czy stacja już była: **NOWA STACJA**, **NOWE PASMO**, **NOWY TRYB** albo **ZROBIONE** (to pasmo i tryb), oraz ostatnie łączności z nią (data, pasmo, tryb, raporty). Znaki z dodatkami (`SP5XX/P`) są łączone ze znakiem podstawowym.
 - **Wpisywane QSO nie ginie**: znak i pozostałe pola zostają po przejściu na inną zakładkę i powrocie. Gdy ta sama stacja zostanie zalogowana inną drogą (FT8 po RR73/73, łączność z WSJT-X, ZAWODY), formularz czyści się sam i pokazuje „Zapisano … o … UTC”; inny, właśnie wpisywany znak zostaje nietknięty.
 
