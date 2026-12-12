@@ -26,5 +26,7 @@ Zakładka **POTA**: spoty aktywatorów z parków (Parks on the Air), statystyki 
 
 API POTA jest nieoficjalne i może się zmienić bez zapowiedzi – jeśli spoty przestaną się pojawiać, komunikat błędu jest w prawym górnym rogu zakładki.
 
+- **Kafelki pasm** nad listą (jak w DX Cluster): kilka pasm naraz (np. 20, 17 i 15 m), przy paśmie liczba spotów; „Wszystkie” – bez filtra. W wąskim oknie statystyki i filtry przechodzą do kolejnego wiersza.
+
 ---
 ← [Narzędzia: pomiar SWR i kto mnie słyszy](PL-Narzedzia-pomiar-SWR-i-kto-mnie-slyszy) · [Strona główna](Home) · [Alerty](PL-Alerty) →

@@ -30,5 +30,13 @@ Zakładka **ZAWODY**: szybkie wpisywanie łączności, punktacja i mnożniki na 
 
 Reguły zostały sprawdzone z regulaminami (CQ WPX 2025, SP DX Contest 2023–2024, IARU HF, ARRL DX, CQ WW), ale organizatorzy czasem je zmieniają – przed zawodami zajrzyj do regulaminu. Wynik w programie to wynik zgłaszany; organizator po sprawdzeniu logów może go skorygować.
 
+### Cotygodniowe mini-zawody CW
+
+- **CWops Test (CWT)**, **K1USN Slow Speed Test (SST)**, **ICWC Medium Speed Test (MST)** i **Tuesday's Telegraphy Contest (TTC, SPCWC)** w *Nowe zawody…*.
+- CWT / SST / MST: pole **Imię** i wymiana bez RST; moja wymiana z imieniem (domyślnie z profilu stacji, zapamiętana na kolejne tygodnie); MST – imię + numer kolejny. Cabrillo bez RST (CWOPS-CWT, K1USN-SST, ICWC-MST).
+- **Historia znaków**: imię i wymiana z poprzednich tygodni wpisują się same po wpisaniu znaku.
+- Punktacja: 1 pkt za QSO (raz na pasmo); mnożnik CWT / MST / TTC – różne znaki, SST – stany, prowincje i kraje.
+- TTC: dubel liczony na pasmo w każdym 15-minutowym etapie (do 8 QSO z jedną stacją), pasma 80 i 40 m, numer ciągły przez rundę, w nagłówku bieżący etap i czas do jego końca; Cabrillo `TTC-SPCWC`.
+
 ---
 ← [Alerty](PL-Alerty) · [Strona główna](Home) · [CAT Share (WSJT-X, JTDX)](PL-CAT-Share-WSJT-X-JTDX) →

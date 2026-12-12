@@ -16,6 +16,7 @@
 - **Noc i linia dnia i nocy:** ciemna strona mapy to noc, pomarańczowa linia – terminator (grayline), wzdłuż którego na niższych pasmach często otwierają się trasy DX; odświeżane co minutę.
 - **Okres** (15 min, 1 h, 6 h, 24 h) i **pasmo** – przełączanie natychmiast (pobierane jest ostatnie 24 h). Podsumowanie: liczba odbiorców, najdalszy, po nocnej stronie, liczba na pasmach; lista odbiorców od najdalszego (najechanie – lokator, emisja, czas).
 - PSKReporter prosi o odpytywanie najwyżej co 5 minut – program tego pilnuje (opcja **co 5 min** odświeża sama). Raporty pojawiają się, gdy odbiorcy wysyłają je do PSKReporter (np. WSJT-X), zwykle z kilkuminutowym opóźnieniem.
+- **RBN na żywo** w „Kto mnie słyszy”: obok PSKReporter spoty z Twoim znakiem ze skimmerów CW / RTTY Reverse Beacon Network (telnet.reversebeacon.net). Osobne przełączniki **PSKReporter** i **RBN** (z liczbą odbiorców) – mapa i lista pokazują wybrane źródła; na liście znacznik P / R. Położenie skimmera – środek kraju.
 
 ---
 ← [PSK31 i PSK63](PL-PSK31-i-PSK63) · [Strona główna](Home) · [POTA – Parki w eterze](PL-POTA-Parki-w-eterze) →

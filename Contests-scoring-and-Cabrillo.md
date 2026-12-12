@@ -30,5 +30,13 @@ The **CONTEST** tab: fast QSO entry, live scoring and multipliers, Cabrillo expo
 
 The rules were checked against the official rules (CQ WPX 2025, SP DX Contest 2023–2024, IARU HF, ARRL DX, CQ WW), but organisers sometimes change them – check the rules before a contest. The score shown is the claimed score; the organiser may adjust it after log checking.
 
+### Weekly CW mini-contests
+
+- **CWops Test (CWT)**, **K1USN Slow Speed Test (SST)**, **ICWC Medium Speed Test (MST)** and **Tuesday's Telegraphy Contest (TTC, SPCWC)** in *New contest…*.
+- CWT / SST / MST: a **Name** field and an exchange without RST; my exchange with the name (by default from the station profile, remembered for the following weeks); MST – name + serial number. Cabrillo without RST (CWOPS-CWT, K1USN-SST, ICWC-MST).
+- **Call history**: name and exchange from previous weeks fill in by themselves after typing the call.
+- Scoring: 1 point per QSO (once per band); multiplier CWT / MST / TTC – distinct calls, SST – states, provinces and countries.
+- TTC: dupes counted per band in each 15-minute stage (up to 8 QSOs with one station), 80 and 40 m, serial continuous through the round, the current stage and time to its end in the header; Cabrillo `TTC-SPCWC`.
+
 ---
 ← [Alerts](Alerts) · [Home](Home) · [CAT Share (WSJT-X, JTDX)](CAT-Share-WSJT-X-JTDX) →

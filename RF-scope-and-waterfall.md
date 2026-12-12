@@ -19,6 +19,8 @@ The scope shows the same data as the radio's display, read through the built-in 
 - **Scrolling:** drag the spectrum left/right with the mouse, swipe sideways with two fingers on a trackpad, or use Shift + mouse wheel. The **plain wheel** over the scope tunes the radio by the STEP (like the VFO knob). In CENTER mode the radio keeps the VFO in the middle of the scope, so scrolling retunes the VFO and the picture follows; in FIX mode the scope range stays put and only the VFO changes.
 - **Save frames** saves raw frames to the Desktop (for diagnosis), **Log** – the FT4222 connection log.
 - **Connection recovery:** when the scope loses sync with the radio (USB interference, long operation), the program reconnects by itself – with no attempt limit while the scope is on: intervals of 1, 2, 5, 10, then every 30 s, and every third attempt is a hardware reset of the FT4222 chip (the scope equivalent of restarting the radio). The state shows in the scope header; details – the **Log** button. Restarting the radio should no longer be needed.
+- **The line between the spectrum and the waterfall** (2D view) can be dragged – ↕ cursor; a double-click restores the default 30%. The range matches the slider in Configuration → Display (10–75%).
+- The **2D / 3D** switch is on the scope bar (next to the waterfall speed), and in 3D view a **perspective** slider sits next to it (left – parallel lines, no slant). Clearing the waterfall (e.g. a span change) also clears the 3D view.
 
 ---
 ← [Transmitting and safety](Transmitting-and-safety) · [Home](Home) · [Display – colours and 3D mode](Display-colours-and-3D-mode) →

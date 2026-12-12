@@ -20,5 +20,9 @@
 
 Spots from the last 30 minutes also appear on the RF scope.
 
+- **Arrow keys ↑↓** in the spot list tune the radio at once (as in POTA); a mouse click puts the call into the log, a double-click tunes.
+- **Extra nodes** (the button with the nodes icon and the number connected, also Configuration → DX Cluster): up to 3 extra nodes at once (e.g. RBN CW, RBN FT8, another DXSpider) – each with its own address, call, password and connect-at-start. Spots go into one list without duplicates (same call ±1 kHz within 10 minutes); commands and the console use the main node.
+- In a narrow window (e.g. the tab in a separate window) the connection and filter bars wrap to the next line, and the list gets a horizontal scroller instead of squeezed buttons.
+
 ---
 ← [Online services (LoTW, QRZ, eQSL, WRL…)](Online-services-LoTW-QRZ-eQSL-WRL) · [Home](Home) · [SSTV – images](SSTV-images) →

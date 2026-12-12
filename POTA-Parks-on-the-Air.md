@@ -26,5 +26,7 @@ The **POTA** tab: activator spots from parks (Parks on the Air), user statistics
 
 The POTA API is unofficial and may change without notice – if spots stop appearing, the error message is in the top right corner of the tab.
 
+- **Band tiles** above the list (as in DX Cluster): several bands at once (e.g. 20, 17 and 15 m), with the spot count next to each band; “All” – no filter. In a narrow window statistics and filters wrap to the next line.
+
 ---
 ← [Tools: SWR sweep and who hears me](Tools-SWR-sweep-and-who-hears-me) · [Home](Home) · [Alerts](Alerts) →

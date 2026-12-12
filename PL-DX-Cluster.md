@@ -20,5 +20,9 @@
 
 Spoty z ostatnich 30 minut pojawiają się też na skopie RF.
 
+- **Strzałki ↑↓** na liście spotów od razu stroją radio (jak w POTA); kliknięcie myszą wpisuje znak do dziennika, dwuklik stroi.
+- **Dodatkowe węzły** (przycisk z ikoną węzłów i liczbą połączonych, także Konfiguracja → DX Cluster): do 3 dodatkowych węzłów naraz (np. RBN CW, RBN FT8, drugi DXSpider) – każdy z własnym adresem, znakiem, hasłem i łączeniem przy starcie. Spoty trafiają do jednej listy bez dubli (ten sam znak ±1 kHz w ciągu 10 minut); komendy i konsola – główny węzeł.
+- W wąskim oknie (np. zakładka w osobnym oknie) paski połączenia i filtrów przechodzą do kolejnego wiersza, a lista ma suwak poziomy zamiast ściskania przycisków.
+
 ---
 ← [Usługi online (LoTW, QRZ, eQSL, WRL…)](PL-Uslugi-online-LoTW-QRZ-eQSL-WRL) · [Strona główna](Home) · [SSTV – obrazy](PL-SSTV-obrazy) →

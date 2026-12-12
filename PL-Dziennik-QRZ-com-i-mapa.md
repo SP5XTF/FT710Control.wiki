@@ -82,6 +82,7 @@ Dane: `~/Library/Application Support/FT710Control/logbook.json` (kopia przy każ
 - Np. łączności z drugiego radia na **2 m, 70 cm, 23 cm** (albo HF): znak z QRZ/HamQTH, **data i godzina UTC**, **pasmo** (160 m … 3 cm) z podpowiedzią typowej częstotliwości dla emisji (do zmiany; częstotliwość musi leżeć w paśmie), **emisja** (także MSK144 i Q65), RST, imię, QTH, **lokator** (z nim łączność liczy się do VUCC), uwagi.
 - **Propagacja** (ADIF PROP_MODE): przemiennik, satelita (z nazwą, np. QO-100 – wymagane przez LoTW), tropo, sporadyczne E, meteor scatter, EME, zorza, F2. **Moje radio** i **moc** (MY_RIG, TX_PWR) – zapamiętywane, więc dla drugiego radia wpisujesz je raz.
 - **Zapisz i następne** – zapisuje i czyści znak, a data, pasmo, emisja i radio zostają (wygodne przy dopisywaniu serii łączności). Zapis jak w dzienniku programu: kraj, strefy, odległość, wysyłka do serwisów.
+- **Eksport ADIF zaznaczonych łączności**: przycisk **Eksportuj…** obok Edytuj / Usuń, pozycja *Eksportuj do ADIF…* w menu pod prawym przyciskiem, a w menu **Plik i kopie** – cały dziennik, zaznaczone albo widoczne wg filtra. Nazwa pliku z datą i liczbą QSO (jedna łączność – znak stacji).
 
 ---
 ← [Ekran – kolory i tryb 3D](PL-Ekran-kolory-i-tryb-3D) · [Strona główna](Home) · [Usługi online (LoTW, QRZ, eQSL, WRL…)](PL-Uslugi-online-LoTW-QRZ-eQSL-WRL) →

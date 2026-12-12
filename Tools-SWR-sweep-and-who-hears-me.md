@@ -16,6 +16,7 @@
 - **Night and the day/night line:** the dark side of the map is night, the orange line – the terminator (grayline), along which DX paths often open on the lower bands; refreshed every minute.
 - **Period** (15 min, 1 h, 6 h, 24 h) and **band** – switching is immediate (the last 24 h is fetched). Summary: number of receivers, the farthest, on the night side, counts per band; the receiver list from the farthest (hover – locator, mode, time).
 - PSKReporter asks for queries at most every 5 minutes – the program keeps to this (the **every 5 min** option refreshes by itself). Reports appear when receivers send them to PSKReporter (e.g. WSJT-X), usually with a few minutes' delay.
+- **Live RBN** in “Who hears me”: alongside PSKReporter, spots of your call from the CW / RTTY skimmers of the Reverse Beacon Network (telnet.reversebeacon.net). Separate **PSKReporter** and **RBN** switches (with the number of receivers) – the map and the list show the selected sources; the list marks them P / R. A skimmer is placed at the centre of its country.
 
 ---
 ← [PSK31 and PSK63](PSK31-and-PSK63) · [Home](Home) · [POTA – Parks on the Air](POTA-Parks-on-the-Air) →

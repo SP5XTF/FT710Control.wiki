@@ -13,7 +13,7 @@
 - The decoder prints only when there is a **narrow CW signal** on the tone – with SSB voice or plain noise it stays silent (no “garbage”). When CW appears, the decoder replays the last 3 s, so the start of a transmission is not lost.
 - A disabled decoder does not analyse audio at all; the spectrum in the tab is computed only while the tab is open.
 - **APF for the decoder (100 Hz)** – a narrow filter on the character-reading path only (station search still sees the whole band). It helps with very weak signals (measured at SNR 0 dB: errors 22.5 → 18.4 %) and changes nothing with strong ones. For the decoder it is always 100 Hz – a narrower filter would turn noise into a “tone” and the decoder would print garbage. **APF (headphones)** in this tab is the AUDIO tab setting; the filter band is marked on the spectrum.
-- **AI – language model:** when a character is ambiguous (dot or dash, a gap inside a character or between characters), the decoder weighs several versions and picks the one that best fits typical QSO language (CQ, DE, 5NN, TU, 73…) and your own and logbook call signs. The current word is shown at once (amber), and corrected by the model when it ends.
+- **AI – language model:** when a character is ambiguous (dot or dash, a gap inside a character or between characters), the decoder weighs several versions and picks the one that best fits typical QSO language (CQ, DE, 5NN, TU, 73…) and your own and logbook call signs. The current word is shown at once (amber), and corrected by the model when it ends. Off by default: in live tests it spoiled the copy more often than it helped – turn it on if it works better for you.
 - Measured on test recordings: clean signal 18–35 WPM ≈ 0–1 % errors, SNR 3 dB ≈ 3 %, uneven fist 2.8 % with the model (7.8 % without), very weak signal (SNR 0 dB) ≈ 24 %; SSB voice – the decoder stays silent.
 
 **Sending** – two methods (the “Send via” field):
@@ -34,6 +34,7 @@ Line method details
 - Call with a QRZ/HamQTH lookup (name, QTH and locator fill in themselves; for a station away from home only the name), entity and “new station” or “worked: N QSOs”.
 - **RST** sent and received – empty fields are saved as 599.
 - **Log QSO** (or ⌘↩) – CW mode, frequency from the radio, saved as in the program's log (entity, zones, distance, upload to services).
+- **Mac sidetone**: the tone of your own keying in the Mac speakers / headphones – with the DTR/RTS line and with the radio keyer (CAT); the radio gives no USB audio while transmitting. Pitch and volume next to the switch. Off by default – the FT-710 has its own sidetone in the radio speaker.
 
 ---
 ← [SSTV – images](SSTV-images) · [Home](Home) · [Propagation](Propagation) →

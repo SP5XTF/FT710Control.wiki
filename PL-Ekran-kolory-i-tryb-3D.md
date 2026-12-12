@@ -22,5 +22,7 @@
 
 **Przywróć domyślne** – paleta klasyczna, tryb 2D, widmo 30% wysokości.
 
+- Przycisk **Styl Yaesu**: paleta **Yaesu** (prawie czarne tło szumu, sygnały jasnoniebieskie → biel → żółć) i jasnoniebieska linia widma z wypełnieniem – jak na ekranie FT-710. Paletę Yaesu można też wybrać ręcznie z listy palet.
+
 ---
 ← [Skop RF i waterfall](PL-Skop-RF-i-waterfall) · [Strona główna](Home) · [Dziennik, QRZ.com i mapa](PL-Dziennik-QRZ-com-i-mapa) →

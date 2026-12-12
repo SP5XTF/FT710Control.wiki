@@ -22,5 +22,7 @@
 
 **Restore defaults** – classic palette, 2D mode, spectrum 30% of the height.
 
+- The **Yaesu style** button: the **Yaesu** palette (almost black noise floor, signals light blue → white → yellow) and a light-blue filled spectrum line – as on the FT-710 screen. The Yaesu palette can also be picked by hand from the palette list.
+
 ---
 ← [RF scope and waterfall](RF-scope-and-waterfall) · [Home](Home) · [Logbook, QRZ.com and map](Logbook-QRZ-com-and-map) →

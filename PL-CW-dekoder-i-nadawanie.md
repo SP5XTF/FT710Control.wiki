@@ -13,7 +13,7 @@ Zakładka **CW**: dekoder telegrafii z dźwięku radia i nadawanie tekstu klucze
 - Dekoder pisze tylko wtedy, gdy na tonie jest **wąski sygnał CW** – przy fonii SSB czy samym szumie milczy (bez „śmieci”). Gdy CW się pojawi, dekoder odtwarza ostatnie 3 s, więc początek transmisji nie ginie.
 - Wyłączony dekoder w ogóle nie analizuje dźwięku; widmo w zakładce liczone jest tylko, gdy zakładka jest otwarta.
 - **APF dla dekodera (100 Hz)** – wąski filtr tylko na torze odczytu znaków (wyszukiwanie stacji dalej widzi całe pasmo). Pomaga przy bardzo słabych sygnałach (pomiar przy SNR 0 dB: błędy 22,5 → 18,4 %), przy silnych nic nie zmienia. Dla dekodera jest zawsze 100 Hz – węższy filtr zamieniałby szum w „ton” i dekoder pisałby śmieci. **APF (słuchawki)** w tej zakładce to ustawienie z zakładki AUDIO; pasmo filtra jest zaznaczone na widmie.
-- **AI – model językowy:** gdy znak jest niejednoznaczny (kropka czy kreska, przerwa w znaku czy między znakami), dekoder rozważa wiele wersji i wybiera tę, która najlepiej pasuje do typowego języka QSO (CQ, DE, 5NN, TU, 73…) oraz do Twojego znaku i znaków z dziennika. Bieżące słowo jest pokazane od razu (kolor bursztynowy), po jego zakończeniu – poprawione przez model.
+- **AI – model językowy:** gdy znak jest niejednoznaczny (kropka czy kreska, przerwa w znaku czy między znakami), dekoder rozważa wiele wersji i wybiera tę, która najlepiej pasuje do typowego języka QSO (CQ, DE, 5NN, TU, 73…) oraz do Twojego znaku i znaków z dziennika. Bieżące słowo jest pokazane od razu (kolor bursztynowy), po jego zakończeniu – poprawione przez model. Domyślnie wyłączony: w testach na żywo częściej psuł odczyt, niż pomagał – włącz, jeśli u Ciebie działa lepiej.
 - Pomiar na nagraniach testowych: czysty sygnał 18–35 WPM ≈ 0–1 % błędów, SNR 3 dB ≈ 3 %, nierówna ręka 2,8 % z modelem (7,8 % bez), bardzo słaby sygnał (SNR 0 dB) ≈ 24 %; fonia SSB – dekoder milczy.
 
 **Nadawanie** – dwie metody do wyboru (pole „Nadawanie przez”):
@@ -34,6 +34,7 @@ Szczegóły metody liniowej
 - Znak z wyszukiwaniem w QRZ/HamQTH (imię, QTH i lokator uzupełniają się same; dla stacji spoza swojego kraju tylko imię), kraj i informacja „nowa stacja” albo „było: N QSO”.
 - **RST** wysłany i odebrany – puste pola zapisują się jako 599.
 - **Zapisz QSO** (albo ⌘↩) – tryb CW, częstotliwość z radia, zapis jak w dzienniku programu (kraj, strefy, odległość, wysyłka do serwisów).
+- **Podsłuch w Macu** (sidetone): ton własnego kluczowania w głośnikach / słuchawkach Maca – przy linii DTR/RTS i przy kluczu radia (CAT); radio przez USB w czasie nadawania nie podaje dźwięku. Wysokość tonu i głośność obok przełącznika. Domyślnie wyłączony – FT-710 ma własny podsłuch w głośniku radia.
 
 ---
 ← [SSTV – obrazy](PL-SSTV-obrazy) · [Strona główna](Home) · [Propagacja](PL-Propagacja) →

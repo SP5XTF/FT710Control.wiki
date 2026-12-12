@@ -19,6 +19,8 @@ Skop pokazuje te same dane co wyświetlacz radia, odczytywane przez wbudowany mo
 - **Przewijanie:** przeciągnij widmo myszą w lewo/prawo, przesuń dwoma palcami w bok na gładziku albo użyj Shift + kółko myszy. **Zwykłe kółko** nad skopem stroi radio krokiem STEP (jak gałka VFO). W trybie CENTER radio trzyma VFO w środku skopu, więc przewinięcie przestraja VFO, a obraz jedzie za nim; w trybie FIX zakres skopu stoi, a zmienia się tylko VFO.
 - **Zapisz ramki** zapisuje surowe ramki na Biurko (do diagnozy), **Log** – przebieg połączenia z FT4222.
 - **Odzyskiwanie połączenia:** gdy skop traci synchronizację z radiem (zakłócenia na USB, długa praca), program sam próbuje połączyć się ponownie – bez limitu prób, dopóki skop jest włączony: odstępy 1, 2, 5, 10, potem co 30 s, a co trzecia próba to sprzętowy reset układu FT4222 (odpowiednik restartu radia dla skopu). Stan widać w nagłówku skopu; szczegóły – przycisk **Log**. Restart radia nie powinien być już potrzebny.
+- **Linię między widmem a waterfallem** (widok 2D) można przeciągać – kursor ↕; dwuklik przywraca domyślne 30%. Zakres jak suwak w Konfiguracji → Ekran (10–75%).
+- Przełącznik **2D / 3D** jest na pasku skopu (obok prędkości waterfalla), a w widoku 3D obok niego suwak **perspektywy** (w lewo – linie równoległe, bez pochylenia). Wyczyszczenie waterfalla (np. zmiana spanu) czyści też widok 3D.
 
 ---
 ← [Nadawanie i bezpieczeństwo](PL-Nadawanie-i-bezpieczenstwo) · [Strona główna](Home) · [Ekran – kolory i tryb 3D](PL-Ekran-kolory-i-tryb-3D) →
