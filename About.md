@@ -10,9 +10,9 @@ FT8/FT4 decoder: **ft8_lib** (Kārlis Goba YL3JG, MIT licence; includes KISS FFT
 
 Maps: Apple MapKit. Station data: QRZ.com (XML interface, account required).
 
-### Beta, updates, licence
+### Project page, updates, licence
 
-- The program is in public beta: https://github.com/sp5xtf/FT710Control – new versions (Releases) and bug reports (Issues).
+- Project page: https://github.com/sp5xtf/FT710Control – new versions (Releases) and bug reports (Issues).
 - **Updates:** the program checks GitHub for new versions at start-up and once a day; when there is a newer one, an orange “New version …” button appears in the status bar. Manually: menu FT710Control → **Check for updates…**.
 - **Licence:** GNU GPL v3.0 – free and open software; third-party components and their licences – the THIRD_PARTY_NOTICES.md file.
 
